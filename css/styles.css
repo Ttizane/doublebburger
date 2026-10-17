@@ -1,0 +1,122 @@
+/* ==========================================================================
+   DOUBLE B. BURGERS & D.B. BREW - CUSTOM STYLES
+   Stili custom non-Tailwind per scrollbar, animazioni, sticker badges, etc.
+   ========================================================================== */
+
+/* ---- Custom Scrollbars ---- */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0c0e12;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #252a38;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #f59e0b;
+}
+
+/* ---- Pop Sticker Badges ---- */
+.sticker-badge {
+  border: 2px solid #000000;
+  box-shadow: 3.5px 3.5px 0px #000000;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sticker-badge:hover {
+  transform: translate(-2px, -2px) rotate(-1deg);
+  box-shadow: 5.5px 5.5px 0px #000000;
+}
+
+/* ---- Background Pattern (subtle noise texture) ---- */
+.bg-pattern {
+  background-image: radial-gradient(circle at 50% 0%, rgba(245, 158, 11, 0.06) 0%, transparent 70%),
+    radial-gradient(circle at 100% 60%, rgba(0, 240, 255, 0.03) 0%, transparent 60%);
+}
+
+/* ---- Tap Handle Dot Glow ---- */
+.tap-online {
+  box-shadow: 0 0 8px #39ff14;
+}
+
+/* ---- Section Divider Rhombus ---- */
+.divider-rhombus {
+  width: 8px;
+  height: 8px;
+  background: #f59e0b;
+  transform: rotate(45deg);
+  box-shadow: 0 0 10px rgba(245, 158, 11, 0.5);
+}
+
+/* ==========================================================================
+   SCROLL REVEAL MICRO-ANIMATIONS
+   ========================================================================== */
+
+/* ---- Fade Up ---- */
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.scroll-reveal.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---- Slide From Left ---- */
+.scroll-reveal-left {
+  opacity: 0;
+  transform: translateX(-36px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.scroll-reveal-left.revealed {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* ---- Slide From Right ---- */
+.scroll-reveal-right {
+  opacity: 0;
+  transform: translateX(36px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.scroll-reveal-right.revealed {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* ---- Scale Up ---- */
+.scroll-reveal-scale {
+  opacity: 0;
+  transform: scale(0.93) translateY(20px);
+  transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.scroll-reveal-scale.revealed {
+  opacity: 1;
+  transform: scale(1) translateY(0);
+}
+
+/* ---- Reduced Motion Preference ---- */
+@media (prefers-reduced-motion: reduce) {
+  .scroll-reveal,
+  .scroll-reveal-left,
+  .scroll-reveal-right,
+  .scroll-reveal-scale {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
