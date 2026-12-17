@@ -4,7 +4,7 @@
 
 /**
  * EU 14 Allergen Names (Reg. UE 1169/2011)
- * Single source of truth — previously duplicated in data.js, app.js and inline HTML.
+ * Single source of truth.
  */
 const ALLERGEN_NAMES = {
   "1": "Cereali contenenti Glutine (frumento, segale, orzo, farro)",

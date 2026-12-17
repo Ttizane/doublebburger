@@ -32,9 +32,9 @@ function filterTaps(category) {
   const buttons = document.querySelectorAll('.tap-filter-btn');
   buttons.forEach(btn => {
     if (btn.getAttribute('data-filter') === category) {
-      btn.className = 'tap-filter-btn active sticker-badge bg-pop-yellow text-black text-xs font-extrabold uppercase px-3.5 py-2 rounded-lg';
+      btn.className = 'tap-filter-btn active pop-btn sticker-badge bg-pop-yellow text-ink-950 font-mono font-bold text-xs uppercase px-4 py-2 ink-border shadow-pop-sm';
     } else {
-      btn.className = 'tap-filter-btn bg-pub-card border border-pub-border text-zinc-300 text-xs font-bold uppercase px-3.5 py-2 rounded-lg hover:border-pop-yellow transition-colors';
+      btn.className = 'tap-filter-btn pop-btn bg-ink-900 border-2 border-pop-cream/40 text-pop-cream font-mono font-bold text-xs uppercase px-4 py-2 shadow-pop-sm hover:border-pop-yellow hover:text-pop-yellow transition-colors';
     }
   });
 
@@ -51,6 +51,7 @@ function filterTaps(category) {
       card.style.display = 'none';
     }
   });
+  if (typeof bind3DTiltCards === 'function') bind3DTiltCards();
 }
 
 // ---- Food Menu Tab Switching ----
@@ -67,7 +68,7 @@ function switchFoodTab(tabId) {
 
   // Reset all tab buttons to inactive state
   document.querySelectorAll('.food-tab-btn').forEach(btn => {
-    btn.className = 'food-tab-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold uppercase tracking-wider transition-all text-zinc-400 hover:text-white';
+    btn.className = 'food-tab-btn pop-btn px-2 sm:px-2.5 xl:px-3 py-2 font-mono font-bold text-[10.5px] sm:text-[11px] xl:text-xs uppercase tracking-tight transition-all text-pop-cream/70 hover:text-pop-yellow hover:bg-ink-800 border-2 border-transparent shrink-0 whitespace-nowrap';
   });
 
   // Show target panel and animate cards
@@ -84,9 +85,32 @@ function switchFoodTab(tabId) {
     });
   }
 
-  // Highlight active tab button
+  // Highlight active tab button and scroll into view smoothly only on mobile
   const targetBtn = document.getElementById(`tabBtn-${tabId}`);
+  const scroller = document.getElementById('foodTabsScroller');
   if (targetBtn) {
-    targetBtn.className = 'food-tab-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold uppercase tracking-wider transition-all bg-pop-yellow text-black shadow-pop-sm';
+    targetBtn.className = 'food-tab-btn active pop-btn px-2 sm:px-2.5 xl:px-3 py-2 font-mono font-bold text-[10.5px] sm:text-[11px] xl:text-xs uppercase tracking-tight transition-all bg-pop-yellow text-ink-950 ink-border shadow-pop-sm shrink-0 whitespace-nowrap';
+    if (window.innerWidth < 1024) {
+      targetBtn.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+    } else if (scroller) {
+      scroller.scrollLeft = 0;
+    }
   }
+
+  if (typeof bind3DTiltCards === 'function') bind3DTiltCards();
 }
+
+// Reset food tabs horizontal scroll offset when switching to desktop
+window.addEventListener('resize', () => {
+  if (window.innerWidth >= 1024) {
+    const scroller = document.getElementById('foodTabsScroller');
+    if (scroller) scroller.scrollLeft = 0;
+  }
+});
+window.addEventListener('DOMContentLoaded', () => {
+  if (window.innerWidth >= 1024) {
+    const scroller = document.getElementById('foodTabsScroller');
+    if (scroller) scroller.scrollLeft = 0;
+  }
+});
+

@@ -1,88 +1,70 @@
 <!DOCTYPE html>
 <html lang="it" class="scroll-smooth">
-
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Double B Burgers & D.B.Brew | Craft Beer & Gourmet Smash Pub Zero Branco</title>
+  <title>Double B. Burgers &amp; D.B.Brew — Zero Branco (TV)</title>
   <meta name="description"
-    content="Double B Burgers a Zero Branco (TV): Gourmet smash burgers, tostoni veneti giganti e birre artigianali autoprodotte D.B.Brew dal 2018. Scopri la Tap List e prenota il tuo tavolo." />
+    content="Double B. Burgers a Zero Branco (TV): Gourmet smash burgers con Angus irlandese Ashbourne, tostoni veneti, shokupan e microbirrificio D.B.Brew dal 2018 con 6 spine e 2 pompe inglesi." />
   <meta name="keywords"
     content="Double B Burgers, D.B.Brew, birre artigianali Zero Branco, smash burger Treviso, tostoni veneti, taproom Zero Branco, hamburgeria artigianale" />
   <meta name="author" content="Double B Burgers & D.B.Brew" />
   <link rel="canonical" href="https://doublebburgers.it/" />
 
-  <!-- Open Graph / Facebook / WhatsApp Preview -->
+  <!-- Open Graph / WhatsApp / Social -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://doublebburgers.it/" />
-  <meta property="og:title" content="Double B Burgers & D.B.Brew | Craft Beer & Gourmet Smash Pub" />
+  <meta property="og:title" content="Double B. Burgers &amp; D.B.Brew | Craft Beer &amp; Gourmet Smash Pub" />
   <meta property="og:description"
-    content="Gourmet smash burgers, tostoni veneti giganti e birre artigianali autoprodotte D.B.Brew dal 2018 a Zero Branco (TV). Scopri la Tap List e prenota il tuo tavolo." />
+    content="Gourmet smash burgers, tostoni veneti giganti e birre artigianali autoprodotte D.B.Brew dal 2018 a Zero Branco (TV)." />
   <meta property="og:image" content="assets/logo.png" />
 
-  <!-- Twitter / X Preview -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Double B Burgers & D.B.Brew" />
+  <meta name="twitter:title" content="Double B. Burgers &amp; D.B.Brew" />
   <meta name="twitter:description" content="Craft beer pub e hamburgeria gourmet a Zero Branco (TV)." />
   <meta name="twitter:image" content="assets/logo.png" />
 
-  <!-- Google Fonts: Bebas Neue for bold pub headlines & Plus Jakarta Sans for modern UI -->
+  <!-- Google Fonts: Archivo Black (display) & Manrope (corpo e UI) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <!-- Tailwind CSS CDN -->
+  <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
-      darkMode: 'class',
       theme: {
         extend: {
-          fontFamily: {
-            display: ['"Bebas Neue"', 'sans-serif'],
-            sans: ['"Plus Jakarta Sans"', 'sans-serif']
-          },
           colors: {
-            pub: {
-              bg: '#0c0e12',
-              card: '#13161f',
-              cardHover: '#181c27',
-              border: 'rgba(255, 255, 255, 0.08)',
-              amber: '#f59e0b',
-              gold: '#fbbf24',
-            },
-            pop: {
-              yellow: '#ffe600',
-              cyan: '#00f0ff',
-              pink: '#ff007f',
-              lime: '#39ff14',
-              orange: '#ff5400',
-              purple: '#9d4edd',
-            }
+            ink: '#11100E',
+            taproom: '#090807',
+            surface: '#1A1815',
+            paper: '#F2EDE4',
+            muted: '#9E978D',
+            hairline: '#2B2723',
+            field: '#3A352F',
+            accent: '#F5C400',
+            crimson: '#E03A2E',
           },
-          boxShadow: {
-            'pop': '4px 4px 0px #000000',
-            'pop-sm': '2.5px 2.5px 0px #000000',
-            'pop-lg': '6px 6px 0px #000000',
-            'glow-amber': '0 0 25px rgba(245, 158, 11, 0.25)',
-            'glow-cyan': '0 0 25px rgba(0, 240, 255, 0.2)',
+          fontFamily: {
+            display: ['"Archivo Black"', 'sans-serif'],
+            sans: ['"Manrope"', 'sans-serif'],
           }
         }
       }
-    }
+    };
   </script>
 
-  <!-- Custom Styles (scrollbars, animations, sticker badges) -->
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="assets/logo.png" type="image/png" />
+  <link rel="stylesheet" href="css/styles.css?v=4" />
 
+  <!-- Schema.org Structured Data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "BarOrPub",
     "name": "Double B Burgers & D.B.Brew",
-    "image": "https://ktlh86.wixsite.com/doublebburgers",
+    "image": "https://doublebburgers.it/assets/hero_burger.jpg",
     "telephone": "+393494721506",
     "address": {
       "@type": "PostalAddress",
@@ -118,271 +100,117 @@
   </script>
 </head>
 
-<body
-  class="bg-pub-bg text-zinc-100 font-sans antialiased selection:bg-pop-yellow selection:text-black min-h-screen flex flex-col bg-pattern">
+<body class="selection:bg-accent selection:text-ink">
 
-  <!-- TOP ANNOUNCEMENT BAR -->
-  <div
-    class="bg-gradient-to-r from-amber-600 via-yellow-500 to-amber-600 text-black py-1.5 px-4 text-xs sm:text-sm font-bold tracking-wider text-center uppercase flex items-center justify-center gap-2 border-b border-black">
-    <span class="inline-block w-2 h-2 rounded-full bg-black animate-ping"></span>
-    <span id="liveStatusBanner">Orario Cucina: Fino alle <strong>22:00</strong> • Pranzo Lun-Ven 12:00-14:00 • Birre
-      artigianali fino a chiusura</span>
-    <span class="hidden md:inline-block">• Via Noalese 99, Zero Branco (TV)</span>
-  </div>
+  <!-- 1. BARRA DI AVANZAMENTO SCROLL -->
+  <div id="scrollProgress" aria-hidden="true"></div>
 
-  <!-- HEADER -->
-  <header
-    class="sticky top-0 z-40 w-full bg-[#0c0e12]/95 backdrop-blur-md border-b border-pub-border transition-all duration-300">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 sm:h-24 flex items-center justify-between">
+  <!-- HEADER STICKY MINIMALE -->
+  <header class="sticky top-0 z-40 bg-ink/95 backdrop-blur-sm border-b border-hairline">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
 
-      <!-- Logo brand group (Enlarged without side text) -->
-      <a href="#hero" class="flex items-center group focus:outline-none py-1" aria-label="Double B Burgers & D.B. Brew">
-        <div class="relative">
-          <img src="assets/logo.png" alt="Double B Burgers Logo"
-            class="w-16 h-16 sm:w-20 sm:h-20 object-contain rounded-2xl bg-black border-2 border-pop-yellow shadow-pop group-hover:scale-105 group-hover:rotate-2 transition-transform" />
-          <span
-            class="absolute -bottom-1 -right-1 bg-pop-pink text-white text-[9px] font-black px-1.5 py-0.5 rounded border border-black uppercase tracking-wider shadow-sm">
-            Brew
-          </span>
+      <!-- Logo con emblema originale + tipografia -->
+      <a href="#" class="flex items-center gap-3 group" aria-label="Double B. Burgers & D.B.Brew">
+        <div class="w-9 h-9 sm:w-10 sm:h-10 bg-accent border border-paper/40 flex items-center justify-center overflow-hidden shrink-0">
+          <img src="assets/logo.png" alt="Double B. Burgers Logo" class="w-full h-full object-contain p-0.5" />
         </div>
+        <span class="font-display text-xl sm:text-2xl tracking-tight text-paper group-hover:text-accent transition-colors">
+          DOUBLE B.
+        </span>
       </a>
 
-      <!-- Desktop nav links -->
-      <nav class="hidden md:flex items-center gap-8">
-        <a href="#taplist"
-          class="text-sm font-semibold tracking-wide text-zinc-300 hover:text-pop-yellow transition-colors flex items-center gap-1.5">
-          <span class="w-2 h-2 rounded-full bg-pop-lime tap-online"></span>
-          Spine D.B.Brew
-        </a>
-        <a href="#menu"
-          class="text-sm font-semibold tracking-wide text-zinc-300 hover:text-pop-yellow transition-colors">
-          Food Menu
-        </a>
-        <a href="#filosofia"
-          class="text-sm font-semibold tracking-wide text-zinc-300 hover:text-pop-yellow transition-colors">
-          Il Birrificio
-        </a>
-        <a href="#locale"
-          class="text-sm font-semibold tracking-wide text-zinc-300 hover:text-pop-yellow transition-colors">
-          Il Pub
-        </a>
-        <a href="#info"
-          class="text-sm font-semibold tracking-wide text-zinc-300 hover:text-pop-yellow transition-colors">
-          Orari & Dove Siamo
-        </a>
+      <!-- Navigazione desktop -->
+      <nav class="hidden md:flex items-center gap-7 lg:gap-8 text-sm font-medium text-muted" aria-label="Navigazione principale">
+        <a href="#cucina" class="hover:text-paper transition-colors">Cucina</a>
+        <a href="#dbbrew" class="hover:text-accent transition-colors">D.B.Brew &amp; Birre</a>
+        <a href="#locale" class="hover:text-paper transition-colors">Il Pub</a>
+        <a href="#orari-dove" class="hover:text-paper transition-colors">Orari &amp; Dove</a>
+        <a href="#prenota" class="hover:text-paper transition-colors">Prenota</a>
       </nav>
 
-      <!-- Desktop Call to action buttons -->
-      <div class="hidden md:flex items-center gap-3">
-        <button onclick="openBookingModal()"
-          class="sticker-badge bg-pop-yellow text-black px-4 py-2 rounded-xl font-extrabold text-sm uppercase tracking-wider hover:bg-yellow-300 transition-colors flex items-center gap-2">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
-              d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-          </svg>
-          Chiama / Prenota
+      <!-- Azioni destra -->
+      <div class="flex items-center gap-3">
+        <button id="cartHeaderBtn" type="button" onclick="openCart()"
+          class="tnum px-4 py-2 text-sm font-semibold border border-field text-paper hover:border-paper transition-colors rounded-none">
+          Asporto<span id="cartCountWrap" class="hidden"> (<span id="cartCount">0</span>)</span>
         </button>
-      </div>
 
-      <!-- Mobile hamburger button -->
-      <div class="flex items-center md:hidden">
-        <button id="mobileMenuBtn" aria-label="Apri Menu"
-          class="p-2 rounded-lg bg-pub-card border border-pub-border text-zinc-300 hover:text-white focus:outline-none">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" id="menuIcon">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
-          </svg>
+        <button id="mobileMenuBtn" type="button" onclick="toggleMobileMenu()" aria-label="Apri menu" aria-expanded="false"
+          class="md:hidden px-3 py-2 text-sm font-semibold border border-field text-paper hover:border-paper rounded-none">
+          Menu
         </button>
       </div>
 
     </div>
 
-    <!-- Mobile Drawer Menu -->
-    <div id="mobileMenu" class="hidden md:hidden bg-[#0c0e12]/98 border-b border-pub-border px-5 pt-3 pb-6 space-y-4">
-      <a href="#taplist" class="block py-2 text-base font-bold text-zinc-200 hover:text-pop-yellow"
-        onclick="closeMobileMenu()">
-        Spine & Birre D.B.Brew
-      </a>
-      <a href="#menu" class="block py-2 text-base font-bold text-zinc-200 hover:text-pop-yellow"
-        onclick="closeMobileMenu()">
-        Food Menu & Smash Burgers
-      </a>
-      <a href="#filosofia" class="block py-2 text-base font-bold text-zinc-200 hover:text-pop-yellow"
-        onclick="closeMobileMenu()">
-        Il Birrificio (Dal 2018)
-      </a>
-      <a href="#locale" class="block py-2 text-base font-bold text-zinc-200 hover:text-pop-yellow"
-        onclick="closeMobileMenu()">
-        Il Pub & Atmosfera
-      </a>
-      <a href="#info" class="block py-2 text-base font-bold text-zinc-200 hover:text-pop-yellow"
-        onclick="closeMobileMenu()">
-        Orari, Mappa & Contatti
-      </a>
-      <div class="pt-3 border-t border-pub-border">
-        <button onclick="openBookingModal(); closeMobileMenu();"
-          class="w-full sticker-badge bg-pop-yellow text-black py-3 rounded-xl font-black text-center uppercase tracking-wider block">
-          Prenota un Tavolo
-        </button>
-      </div>
+    <!-- Menu mobile -->
+    <div id="mobileMenu" class="hidden md:hidden bg-surface border-t border-hairline">
+      <nav class="max-w-6xl mx-auto px-5 py-3 flex flex-col divide-y divide-hairline text-base font-medium">
+        <a href="#cucina" onclick="closeMobileMenu()" class="py-3.5 text-paper hover:text-accent">Cucina</a>
+        <a href="#dbbrew" onclick="closeMobileMenu()" class="py-3.5 text-accent font-semibold">D.B.Brew &amp; Birre</a>
+        <a href="#locale" onclick="closeMobileMenu()" class="py-3.5 text-paper hover:text-accent">Il Pub</a>
+        <a href="#orari-dove" onclick="closeMobileMenu()" class="py-3.5 text-paper hover:text-accent">Orari &amp; Dove</a>
+        <a href="#prenota" onclick="closeMobileMenu()" class="py-3.5 text-paper hover:text-accent">Prenota</a>
+      </nav>
     </div>
   </header>
 
-  <main class="flex-grow">
+  <main>
 
-    <!-- HERO SECTION -->
-    <section id="hero" class="relative pt-12 pb-20 md:pt-20 md:pb-28 overflow-hidden">
-      <!-- Glow effects behind hero -->
-      <div
-        class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[550px] h-[350px] bg-amber-500/10 blur-[120px] rounded-full pointer-events-none">
-      </div>
-      <div
-        class="absolute top-1/3 right-10 w-[300px] h-[300px] bg-pop-cyan/10 blur-[100px] rounded-full pointer-events-none">
-      </div>
+    <!-- HERO EDITORIALE ASIMMETRICA -->
+    <section class="border-b border-hairline">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 py-14 sm:py-20 lg:py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
 
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <!-- Sinistra (7 colonne) -->
+          <div class="lg:col-span-7">
+            <p class="text-xs font-bold tracking-[0.18em] uppercase text-accent mb-4 stagger-item">
+              CRAFT BEER &amp; GOURMET SMASH PUB · DAL 2018
+            </p>
 
-          <!-- Text and presentation col -->
-          <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
-
-            <!-- Badges line -->
-            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2.5">
-              <span
-                class="sticker-badge bg-pop-yellow text-black font-extrabold text-xs uppercase px-3 py-1 rounded-lg">
-                Via Noalese 99, Zero Branco (TV)
-              </span>
-              <span class="sticker-badge bg-pop-cyan text-black font-extrabold text-xs uppercase px-3 py-1 rounded-lg">
-                D.B.Brew Microbirrificio dal 2018
-              </span>
-              <span class="bg-black/60 text-zinc-300 border border-white/10 font-semibold text-xs px-3 py-1 rounded-lg">
-                Smash Meat & Craft Yeast
-              </span>
-            </div>
-
-            <!-- Big Impactful Bebas title -->
-            <h1
-              class="font-display text-5xl sm:text-6xl md:text-7xl lg:text-8xl tracking-tight text-white uppercase leading-[0.92]">
-              CRAFT BEERS <br class="hidden sm:inline" />
-              <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-pop-yellow to-amber-500">
-                & SMASH BURGERS
-              </span>
+            <h1 class="font-display text-5xl sm:text-6xl lg:text-[74px] leading-[0.94] tracking-tight text-paper uppercase reveal-trigger">
+              <span class="reveal-mask"><span class="reveal-line">DOUBLE B.</span></span>
+              <span class="reveal-mask"><span class="reveal-line text-accent" style="transition-delay: 90ms;">BURGERS</span></span>
             </h1>
 
-            <p class="text-zinc-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 font-normal leading-relaxed">
-              Il pub di riferimento a Zero Branco dove la cultura del fusto incontra la cucina gourmet.
-              Le leggendarie birre <strong>D.B.Brew</strong> spillate a regola d'arte, smash patties dorati,
-              tostoni della tradizione veneta e ingredienti a filiera controllata.
+            <p class="mt-7 text-base sm:text-lg text-muted leading-relaxed max-w-xl stagger-item" data-stagger="1">
+              Il pub di riferimento a Zero Branco dove la cultura del fusto incontra la cucina gourmet. Maciniamo ogni giorno Chuck Roll di Angus irlandese certificato Ashbourne, pane buns e shokupan artigianali, tostoni veneti e le nostre birre <strong class="text-paper font-semibold">D.B.Brew</strong>.
             </p>
 
-            <!-- Key indicators row -->
-            <div class="grid grid-cols-3 gap-3 py-2 max-w-md mx-auto lg:mx-0">
-              <div class="bg-pub-card p-3 rounded-xl border border-pub-border text-center">
-                <span class="font-display text-3xl text-pop-yellow block leading-none">6+</span>
-                <span class="text-[11px] font-semibold text-zinc-400 uppercase tracking-wider">Spine Live</span>
-              </div>
-              <div class="bg-pub-card p-3 rounded-xl border border-pub-border text-center">
-                <span class="font-display text-3xl text-pop-cyan block leading-none">100%</span>
-                <span class="text-[11px] font-semibold text-zinc-400 uppercase tracking-wider">Carni Selezionate</span>
-              </div>
-              <div class="bg-pub-card p-3 rounded-xl border border-pub-border text-center">
-                <span class="font-display text-3xl text-pop-lime block leading-none">22:00</span>
-                <span class="text-[11px] font-semibold text-zinc-400 uppercase tracking-wider">Chiusura Cucina</span>
-              </div>
-            </div>
+            <p class="mt-4 text-sm font-semibold tracking-wide uppercase text-paper/90 stagger-item" data-stagger="2">
+              Via Noalese 99 · Zero Branco (TV)
+            </p>
 
-            <!-- Action buttons -->
-            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
-              <a href="#taplist"
-                class="w-full sm:w-auto sticker-badge bg-pop-yellow text-black px-7 py-3.5 rounded-xl font-black text-sm uppercase tracking-wider hover:bg-yellow-300 transition-all text-center">
-                Esplora la Tap List
+            <!-- Due CTA ben distinte -->
+            <div class="mt-9 flex flex-wrap items-center gap-4 stagger-item" data-stagger="3">
+              <a href="#cucina"
+                class="magnetic-btn inline-block px-7 py-4 bg-accent text-ink font-bold text-sm sm:text-base tracking-tight hover:bg-paper rounded-none">
+                Esplora la Cucina
               </a>
-              <a href="#menu"
-                class="w-full sm:w-auto sticker-badge bg-[#181b24] text-white border-2 border-white/20 px-7 py-3.5 rounded-xl font-bold text-sm uppercase tracking-wider hover:border-pop-yellow transition-all text-center">
-                Scopri il Food Menu
+              <a href="#dbbrew"
+                class="magnetic-btn inline-block px-7 py-4 border border-paper/70 text-paper font-semibold text-sm sm:text-base tracking-tight hover:border-accent hover:text-accent rounded-none">
+                Vai alle Birre D.B.Brew
               </a>
-              <button onclick="openBookingModal()"
-                class="w-full sm:w-auto sticker-badge bg-pop-pink text-white px-6 py-3.5 rounded-xl font-black text-sm uppercase tracking-wider hover:bg-pink-600 transition-all text-center">
-                Prenota Tavolo
-              </button>
             </div>
-
           </div>
 
-          <!-- Hero Graphic: Pop Art Beer Can & Burger Composition -->
-          <div class="lg:col-span-5 flex justify-center relative">
+          <!-- Destra (5 colonne): Poster serigrafico con immagine reale del sito e orario di oggi -->
+          <div class="lg:col-span-5 relative">
+            <div class="hidden sm:block absolute -left-5 top-8 bottom-16 w-10 halftone-accent opacity-35 pointer-events-none" aria-hidden="true"></div>
 
-            <div
-              class="relative w-full max-w-sm sm:max-w-md aspect-square rounded-3xl bg-gradient-to-b from-[#181b24] to-[#0f1118] border-2 border-white/10 p-6 flex flex-col justify-between shadow-2xl overflow-hidden group">
+            <div class="poster-frame aspect-[4/5] sm:aspect-[16/11] lg:aspect-[4/5]">
+              <img
+                id="heroParallaxImg"
+                src="assets/hero_burger.jpg"
+                alt="Double B. Burger artigianale con Angus irlandese Ashbourne"
+                class="poster-photo"
+              />
+            </div>
 
-              <!-- Pop art backdrop shapes inside box -->
-              <div class="absolute -top-10 -right-10 w-44 h-44 rounded-full bg-pop-pink/20 blur-xl"></div>
-              <div class="absolute -bottom-10 -left-10 w-44 h-44 rounded-full bg-pop-yellow/20 blur-xl"></div>
-
-              <!-- Top sticker tag -->
-              <div class="flex justify-between items-start z-10">
-                <div
-                  class="sticker-badge bg-pop-pink text-white font-black text-xs uppercase px-3 py-1 rounded-md rotate-[-3deg]">
-                  #FRESHFROMTAP
-                </div>
-                <div
-                  class="sticker-badge bg-pop-lime text-black font-black text-xs uppercase px-2.5 py-1 rounded-md rotate-[2deg]">
-                  LIVE ON DRAFT
-                </div>
-              </div>
-
-              <!-- Main central pop art SVG illustration (Stylized Beer & Burger) -->
-              <div class="my-auto py-6 flex items-center justify-center relative z-10">
-                <svg viewBox="0 0 320 280" class="w-full h-auto max-h-56 drop-shadow-xl" fill="none"
-                  xmlns="http://www.w3.org/2000/svg">
-                  <!-- Burger graphic on left -->
-                  <g transform="translate(20, 70)">
-                    <path d="M10 70 C10 20, 110 20, 110 70 Z" fill="#E67E22" stroke="#000" stroke-width="4" />
-                    <circle cx="45" cy="45" r="2.5" fill="#FFEAA7" />
-                    <circle cx="75" cy="40" r="2.5" fill="#FFEAA7" />
-                    <circle cx="60" cy="55" r="2.5" fill="#FFEAA7" />
-                    <path d="M5 70 Q25 60 45 70 Q65 60 85 70 Q105 60 115 70" stroke="#39FF14" stroke-width="6"
-                      stroke-linecap="round" />
-                    <rect x="12" y="74" width="96" height="8" rx="4" fill="#FF0055" stroke="#000" stroke-width="3" />
-                    <path d="M10 84 L110 84 L100 96 L75 92 L60 102 L40 88 L10 84 Z" fill="#FFE600" stroke="#000"
-                      stroke-width="3" />
-                    <rect x="8" y="94" width="104" height="12" rx="4" fill="#5D3A1A" stroke="#000" stroke-width="3" />
-                    <path d="M12 108 C12 120, 108 120, 108 108 Z" fill="#D35400" stroke="#000" stroke-width="4" />
-                  </g>
-
-                  <!-- Craft Beer Mug / Can on right -->
-                  <g transform="translate(140, 20)">
-                    <path d="M35 50 L115 50 L100 210 L50 210 Z" fill="#F59E0B" stroke="#000" stroke-width="5" />
-                    <path d="M30 50 C30 35, 55 35, 65 42 C75 32, 95 32, 105 40 C115 35, 125 45, 120 52 Z" fill="#FFFFFF"
-                      stroke="#000" stroke-width="4" />
-                    <circle cx="60" cy="120" r="4" fill="#FFE600" opacity="0.8" />
-                    <circle cx="85" cy="140" r="3" fill="#FFE600" opacity="0.8" />
-                    <circle cx="70" cy="170" r="5" fill="#FFE600" opacity="0.8" />
-
-                    <!-- Pop Art Sticker overlayed on beer glass -->
-                    <g transform="translate(42, 85) rotate(-6)">
-                      <rect x="0" y="0" width="70" height="70" rx="10" fill="#00F0FF" stroke="#000" stroke-width="4" />
-                      <circle cx="35" cy="35" r="22" fill="#FFE600" stroke="#000" stroke-width="3" />
-                      <path d="M22 28 L48 28 L45 36 L25 36 Z" fill="#000" />
-                      <path d="M28 42 L26 50 L31 43" stroke="#FFF" stroke-width="3" stroke-linecap="round" />
-                      <path d="M42 42 L44 50 L39 43" stroke="#FFF" stroke-width="3" stroke-linecap="round" />
-                      <path d="M30 40 Q35 44 40 40" stroke="#000" stroke-width="2.5" />
-                      <text x="35" y="65" font-family="'Bebas Neue', sans-serif" font-size="9" fill="#000"
-                        text-anchor="middle" font-weight="bold">D.B.BREW</text>
-                    </g>
-                  </g>
-                </svg>
-              </div>
-
-              <!-- Bottom interactive status pill -->
-              <div
-                class="z-10 bg-black/80 backdrop-blur border border-white/10 p-3 rounded-2xl flex items-center justify-between">
-                <div class="flex items-center gap-2">
-                  <div class="w-3 h-3 rounded-full bg-pop-lime animate-pulse"></div>
-                  <span class="text-xs font-bold uppercase tracking-wider text-white">Taproom & Cucina Open</span>
-                </div>
-                <span class="text-xs font-mono text-pop-yellow font-bold">18:00 – Chiusura</span>
-              </div>
-
+            <!-- Striscia informativa orario odierno reale -->
+            <div class="mt-6 pt-4 border-t border-hairline flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm tnum">
+              <span id="todayHoursText" class="text-paper font-semibold">Caricamento orari...</span>
+              <a href="tel:+393494721506" class="text-muted hover:text-accent transition-colors font-medium">349 472 1506</a>
             </div>
           </div>
 
@@ -390,2083 +218,581 @@
       </div>
     </section>
 
-    <!-- TAPLIST SECTION (D.B. BREW - DA ASSETS/BIRRE.PNG) -->
-    <section id="taplist" class="py-20 bg-[#0e1017] border-y border-pub-border relative">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- =======================================================================
+         SEZIONE 1 — MANGIARE (LA CUCINA) — SU SFONDO #11100E
+         ======================================================================= -->
+    <section id="cucina" class="bg-ink py-16 sm:py-24 scroll-mt-16">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
 
-        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6 scroll-reveal">
-          <div class="space-y-3">
-            <div class="flex items-center gap-2">
-              <span class="w-2.5 h-2.5 rounded-full bg-pop-yellow"></span>
-              <span class="text-xs font-extrabold uppercase tracking-widest text-pop-yellow">D.B.Brew Craft
-                Lineup</span>
-            </div>
-            <h2 class="font-display text-4xl sm:text-5xl md:text-6xl text-white tracking-wide uppercase leading-none">
-              LE BIRRE ALLA SPINA
+        <!-- Intestazione editoriale netta -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end pb-8 border-b border-hairline">
+          <div class="lg:col-span-7 reveal-trigger">
+            <p class="text-xs font-bold tracking-[0.18em] uppercase text-accent mb-2">01 / CUCINA</p>
+            <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl tracking-tight text-paper uppercase">
+              <span class="reveal-mask"><span class="reveal-line">MANGIARE</span></span>
             </h2>
-            <p class="text-zinc-400 text-sm sm:text-base max-w-2xl leading-relaxed">
-              La nostra grande passione per la birra artigianale: impianto di produzione da 350 litri con piccole
-              quantità prodotte e consumate sempre fresche a rotazione nelle nostre spine!
+          </div>
+          <div class="lg:col-span-5">
+            <p class="text-sm text-muted leading-relaxed">
+              Carne Chuck Roll di Angus irlandese Ashbourne macinata ogni giorno, buns e shokupan fatti da noi. Cucina operativa fino alle <span class="text-paper font-semibold tnum">22:00</span>; pranzo Lun–Ven <span class="text-paper font-semibold tnum">12:00–14:00</span>.
             </p>
           </div>
+        </div>
 
-          <!-- Style filter buttons -->
-          <div class="flex flex-wrap items-center gap-2" id="tapFilterGroup">
-            <button onclick="filterTaps('all')" data-filter="all"
-              class="tap-filter-btn active sticker-badge bg-pop-yellow text-black text-xs font-extrabold uppercase px-3.5 py-2 rounded-lg">
-              Tutte (8)
+        <!-- Tab categorie con Sliding Ink Indicator -->
+        <div class="sticky top-16 sm:top-20 z-30 bg-ink border-b border-hairline">
+          <div class="relative flex items-center gap-6 sm:gap-8 overflow-x-auto no-scrollbar" id="menuTabsContainer" role="tablist" aria-label="Categorie menu cucina">
+            <button type="button" role="tab" aria-selected="true" data-cat="burgers200" onclick="selectKitchenTab('burgers200', this)"
+              class="kitchen-tab py-4 text-sm sm:text-[15px] font-bold whitespace-nowrap text-paper transition-colors">
+              Hamburger 200g
             </button>
-            <button onclick="filterTaps('spina')" data-filter="spina"
-              class="tap-filter-btn bg-pub-card border border-pub-border text-zinc-300 text-xs font-bold uppercase px-3.5 py-2 rounded-lg hover:border-pop-cyan transition-colors">
-              Spina CO2 (6)
+            <button type="button" role="tab" aria-selected="false" data-cat="smash" onclick="selectKitchenTab('smash', this)"
+              class="kitchen-tab py-4 text-sm sm:text-[15px] font-medium whitespace-nowrap text-muted hover:text-paper transition-colors">
+              Smashburger 100g
             </button>
-            <button onclick="filterTaps('pompa')" data-filter="pompa"
-              class="tap-filter-btn bg-pub-card border border-pub-border text-zinc-300 text-xs font-bold uppercase px-3.5 py-2 rounded-lg hover:border-pop-orange transition-colors">
-              Pompa Inglese (2)
+            <button type="button" role="tab" aria-selected="false" data-cat="sandwich" onclick="selectKitchenTab('sandwich', this)"
+              class="kitchen-tab py-4 text-sm sm:text-[15px] font-medium whitespace-nowrap text-muted hover:text-paper transition-colors">
+              Shokupan, Club &amp; Toast
             </button>
+            <button type="button" role="tab" aria-selected="false" data-cat="fritti" onclick="selectKitchenTab('fritti', this)"
+              class="kitchen-tab py-4 text-sm sm:text-[15px] font-medium whitespace-nowrap text-muted hover:text-paper transition-colors">
+              Fritti &amp; Sfizi
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-cat="cucina" onclick="selectKitchenTab('cucina', this)"
+              class="kitchen-tab py-4 text-sm sm:text-[15px] font-medium whitespace-nowrap text-muted hover:text-paper transition-colors">
+              Carne &amp; Insalate
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-cat="dolci" onclick="selectKitchenTab('dolci', this)"
+              class="kitchen-tab py-4 text-sm sm:text-[15px] font-medium whitespace-nowrap text-muted hover:text-paper transition-colors">
+              Dolci &amp; Salse
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-cat="bar" onclick="selectKitchenTab('bar', this)"
+              class="kitchen-tab py-4 text-sm sm:text-[15px] font-medium whitespace-nowrap text-muted hover:text-paper transition-colors">
+              Bar, Vini &amp; Aperitivi
+            </button>
+            <!-- Indicatore scorrevole giallo -->
+            <div id="tabIndicator" class="tab-indicator" aria-hidden="true"></div>
           </div>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6" id="tapListContainer">
-
-          <!-- Tap 1: HARINA 2.0 -->
-          <div
-            data-delay="0" class="beer-card scroll-reveal bg-pub-card hover:bg-pub-cardHover rounded-2xl p-5 border border-pub-border transition-all duration-300 shadow-xl flex flex-col sm:flex-row gap-5 items-start relative group"
-            data-category="spina">
-            <div
-              class="relative shrink-0 w-32 h-32 flex items-center justify-center group-hover:scale-105 group-hover:-rotate-2 transition-transform overflow-hidden">
-              <span
-                class="absolute -top-1 -right-1 bg-pop-yellow text-black text-[9px] font-black uppercase px-2 py-0.5 rounded border border-black z-10">
-                #01 TAP
-              </span>
-              <img src="assets/beers/harina.png" alt="Harina 2.0 Italian Pils D.B. Brew" class="w-full h-full object-contain p-0.5 drop-shadow-md group-hover:scale-110 transition-transform duration-300" loading="lazy" />
-            </div>
-            <div class="flex-1 space-y-2.5 w-full">
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <div class="flex items-center gap-2">
-                  <h3
-                    class="font-display text-2xl tracking-wide text-white group-hover:text-pop-yellow transition-colors">
-                    HARINA 2.0
-                  </h3>
-                  <span
-                    class="sticker-badge bg-pop-lime text-black text-[11px] font-black uppercase px-2 py-0.5 rounded">
-                    Italian Pils
-                  </span>
-                </div>
-                <span
-                  class="text-xs font-bold text-amber-400 bg-amber-400/10 px-2 py-0.5 rounded border border-amber-400/20">
-                  4.9%
-                </span>
-              </div>
-              <p class="text-zinc-400 text-xs sm:text-sm line-clamp-2 leading-relaxed">
-                Pilsner italiana a bassa fermentazione, freschissima e beverina con luppolatura nobile floreale ed
-                erbacea.
-              </p>
-              <div class="pt-2 border-t border-pub-border/70 flex flex-wrap items-center justify-between gap-2">
-                <span class="text-[11px] font-bold text-zinc-500 uppercase tracking-widest">Spina CO2</span>
-                <div class="flex items-center gap-2.5 text-xs text-zinc-300">
-                  <span>Picc <strong class="text-pop-yellow font-bold">€3.50</strong></span>
-                  <span class="text-zinc-600">•</span>
-                  <span>Med <strong class="text-pop-yellow font-bold">€5.50</strong></span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Tap 2: AN DEOCH -->
-          <div
-            data-delay="100" class="beer-card scroll-reveal bg-pub-card hover:bg-pub-cardHover rounded-2xl p-5 border border-pub-border transition-all duration-300 shadow-xl flex flex-col sm:flex-row gap-5 items-start relative group"
-            data-category="spina">
-            <div
-              class="relative shrink-0 w-32 h-32 flex items-center justify-center group-hover:scale-105 group-hover:rotate-2 transition-transform overflow-hidden">
-              <span
-                class="absolute -top-1 -right-1 bg-pop-orange text-white text-[9px] font-black uppercase px-2 py-0.5 rounded border border-black z-10">
-                #02 TAP
-              </span>
-              <img src="assets/beers/an_deoch.jpg" alt="An Deoch Medieval Gruyt Red Ale D.B. Brew" class="w-full h-full object-cover rounded-xl drop-shadow-md group-hover:scale-110 transition-transform duration-300" loading="lazy" />
-            </div>
-            <div class="flex-1 space-y-2.5 w-full">
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <div class="flex items-center gap-2">
-                  <h3
-                    class="font-display text-2xl tracking-wide text-white group-hover:text-pop-yellow transition-colors">
-                    AN DEOCH
-                  </h3>
-                  <span
-                    class="sticker-badge bg-pop-orange text-white text-[11px] font-black uppercase px-2 py-0.5 rounded">
-                    Red Ale
-                  </span>
-                </div>
-                <span
-                  class="text-xs font-bold text-amber-400 bg-amber-400/10 px-2 py-0.5 rounded border border-amber-400/20">
-                  5.5%
-                </span>
-              </div>
-              <p class="text-zinc-400 text-xs sm:text-sm line-clamp-2 leading-relaxed">
-                Ale ambrata d'ispirazione irlandese con calde note di malto tostato, caramello, biscotto e corpo
-                morbido.
-              </p>
-              <div class="pt-2 border-t border-pub-border/70 flex flex-wrap items-center justify-between gap-2">
-                <span class="text-[11px] font-bold text-zinc-500 uppercase tracking-widest">Spina CO2</span>
-                <div class="flex items-center gap-2.5 text-xs text-zinc-300">
-                  <span>Picc <strong class="text-pop-yellow font-bold">€3.50</strong></span>
-                  <span class="text-zinc-600">•</span>
-                  <span>Med <strong class="text-pop-yellow font-bold">€5.50</strong></span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Tap 3: FALLING WALRUS -->
-          <div
-            data-delay="0" class="beer-card scroll-reveal bg-pub-card hover:bg-pub-cardHover rounded-2xl p-5 border border-pub-border transition-all duration-300 shadow-xl flex flex-col sm:flex-row gap-5 items-start relative group"
-            data-category="spina">
-            <div
-              class="relative shrink-0 w-32 h-32 flex items-center justify-center group-hover:scale-105 group-hover:-rotate-2 transition-transform overflow-hidden">
-              <span
-                class="absolute -top-1 -right-1 bg-pop-cyan text-black text-[9px] font-black uppercase px-2 py-0.5 rounded border border-black z-10">
-                #03 TAP
-              </span>
-              <img src="assets/beers/falling_walrus.png" alt="Falling Walrus Cold IPA D.B. Brew" class="w-full h-full object-contain p-0.5 drop-shadow-md group-hover:scale-110 transition-transform duration-300" loading="lazy" />
-            </div>
-            <div class="flex-1 space-y-2.5 w-full">
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <div class="flex items-center gap-2">
-                  <h3
-                    class="font-display text-2xl tracking-wide text-white group-hover:text-pop-yellow transition-colors">
-                    FALLING WALRUS
-                  </h3>
-                  <span
-                    class="sticker-badge bg-pop-cyan text-black text-[11px] font-black uppercase px-2 py-0.5 rounded">
-                    Cold IPA
-                  </span>
-                </div>
-                <span
-                  class="text-xs font-bold text-amber-400 bg-amber-400/10 px-2 py-0.5 rounded border border-amber-400/20">
-                  6.5%
-                </span>
-              </div>
-              <p class="text-zinc-400 text-xs sm:text-sm line-clamp-2 leading-relaxed">
-                Cold IPA esplosiva fermentata a bassa temperatura con generoso dry-hopping Citra & Mosaic, profilo secco
-                e note di resina di pino e pompelmo rosa.
-              </p>
-              <div class="pt-2 border-t border-pub-border/70 flex flex-wrap items-center justify-between gap-2">
-                <span class="text-[11px] font-bold text-zinc-500 uppercase tracking-widest">Spina CO2</span>
-                <div class="flex items-center gap-2.5 text-xs text-zinc-300">
-                  <span>Picc <strong class="text-pop-yellow font-bold">€4.00</strong></span>
-                  <span class="text-zinc-600">•</span>
-                  <span>Med <strong class="text-pop-yellow font-bold">€6.00</strong></span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Tap 4: DOWNTOWN 'RILLA -->
-          <div
-            data-delay="100" class="beer-card scroll-reveal bg-pub-card hover:bg-pub-cardHover rounded-2xl p-5 border border-pub-border transition-all duration-300 shadow-xl flex flex-col sm:flex-row gap-5 items-start relative group"
-            data-category="spina">
-            <div
-              class="relative shrink-0 w-32 h-32 flex items-center justify-center group-hover:scale-105 group-hover:rotate-2 transition-transform overflow-hidden">
-              <span
-                class="absolute -top-1 -right-1 bg-pop-pink text-white text-[9px] font-black uppercase px-2 py-0.5 rounded border border-black z-10">
-                #04 TAP
-              </span>
-              <img src="assets/beers/downtown_rilla.png" alt="Downtown 'Rilla Modern Blanche D.B. Brew" class="w-full h-full object-contain p-0.5 drop-shadow-md group-hover:scale-110 transition-transform duration-300" loading="lazy" />
-            </div>
-            <div class="flex-1 space-y-2.5 w-full">
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <div class="flex items-center gap-2">
-                  <h3
-                    class="font-display text-2xl tracking-wide text-white group-hover:text-pop-yellow transition-colors">
-                    DOWNTOWN 'RILLA
-                  </h3>
-                  <span
-                    class="sticker-badge bg-pop-pink text-white text-[11px] font-black uppercase px-2 py-0.5 rounded">
-                    Modern Blanche
-                  </span>
-                </div>
-                <span
-                  class="text-xs font-bold text-amber-400 bg-amber-400/10 px-2 py-0.5 rounded border border-amber-400/20">
-                  5.2%
-                </span>
-              </div>
-              <p class="text-zinc-400 text-xs sm:text-sm line-clamp-2 leading-relaxed">
-                Birra di frumento chiara, speziata e rinfrescante con scorze d'arancia e coriandolo, beva dissetante e
-                fragrante.
-              </p>
-              <div class="pt-2 border-t border-pub-border/70 flex flex-wrap items-center justify-between gap-2">
-                <span class="text-[11px] font-bold text-zinc-500 uppercase tracking-widest">Spina CO2</span>
-                <div class="flex items-center gap-2.5 text-xs text-zinc-300">
-                  <span>Picc <strong class="text-pop-yellow font-bold">€4.00</strong></span>
-                  <span class="text-zinc-600">•</span>
-                  <span>Med <strong class="text-pop-yellow font-bold">€6.00</strong></span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Tap 5: V PER NERVOSO -->
-          <div
-            data-delay="0" class="beer-card scroll-reveal bg-pub-card hover:bg-pub-cardHover rounded-2xl p-5 border border-pub-border transition-all duration-300 shadow-xl flex flex-col sm:flex-row gap-5 items-start relative group"
-            data-category="spina">
-            <div
-              class="relative shrink-0 w-32 h-32 flex items-center justify-center group-hover:scale-105 group-hover:-rotate-1 transition-transform overflow-hidden">
-              <span
-                class="absolute -top-1 -right-1 bg-pop-yellow text-black text-[9px] font-black uppercase px-2 py-0.5 rounded border border-black z-10">
-                #05 TAP
-              </span>
-              <img src="assets/beers/v_per_nervoso.png" alt="V per Nervoso American IPA D.B. Brew" class="w-full h-full object-contain p-0.5 drop-shadow-md group-hover:scale-110 transition-transform duration-300" loading="lazy" />
-            </div>
-            <div class="flex-1 space-y-2.5 w-full">
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <div class="flex items-center gap-2">
-                  <h3
-                    class="font-display text-2xl tracking-wide text-white group-hover:text-pop-yellow transition-colors">
-                    V PER NERVOSO
-                  </h3>
-                  <span
-                    class="sticker-badge bg-pop-yellow text-black text-[11px] font-black uppercase px-2 py-0.5 rounded">
-                    American IPA
-                  </span>
-                </div>
-                <span
-                  class="text-xs font-bold text-amber-400 bg-amber-400/10 px-2 py-0.5 rounded border border-amber-400/20">
-                  6.0%
-                </span>
-              </div>
-              <p class="text-zinc-400 text-xs sm:text-sm line-clamp-2 leading-relaxed">
-                IPA americana dorata e brillante. Carica massiccia di luppoli d'oltreoceano, note agrumate e amaro
-                deciso persistente.
-              </p>
-              <div class="pt-2 border-t border-pub-border/70 flex flex-wrap items-center justify-between gap-2">
-                <span class="text-[11px] font-bold text-zinc-500 uppercase tracking-widest">Spina CO2</span>
-                <div class="flex items-center gap-2.5 text-xs text-zinc-300">
-                  <span>Picc <strong class="text-pop-yellow font-bold">€4.00</strong></span>
-                  <span class="text-zinc-600">•</span>
-                  <span>Med <strong class="text-pop-yellow font-bold">€6.00</strong></span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Tap 6: CANDY DOG -->
-          <div
-            data-delay="100" class="beer-card scroll-reveal bg-pub-card hover:bg-pub-cardHover rounded-2xl p-5 border border-pub-border transition-all duration-300 shadow-xl flex flex-col sm:flex-row gap-5 items-start relative group"
-            data-category="spina">
-            <div
-              class="relative shrink-0 w-32 h-32 flex items-center justify-center group-hover:scale-105 group-hover:rotate-2 transition-transform overflow-hidden">
-              <span
-                class="absolute -top-1 -right-1 bg-pop-purple text-white text-[9px] font-black uppercase px-2 py-0.5 rounded border border-black z-10">
-                #06 TAP
-              </span>
-              <img src="assets/beers/candy_dog.png" alt="Candy Dog Barley BAU Wine D.B. Brew" class="w-full h-full object-contain p-0.5 drop-shadow-md group-hover:scale-110 transition-transform duration-300" loading="lazy" />
-            </div>
-            <div class="flex-1 space-y-2.5 w-full">
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <div class="flex items-center gap-2">
-                  <h3
-                    class="font-display text-2xl tracking-wide text-white group-hover:text-pop-yellow transition-colors">
-                    CANDY DOG
-                  </h3>
-                  <span
-                    class="sticker-badge bg-pop-purple text-white text-[11px] font-black uppercase px-2 py-0.5 rounded">
-                    Barley Wine
-                  </span>
-                </div>
-                <span
-                  class="text-xs font-bold text-amber-400 bg-amber-400/10 px-2 py-0.5 rounded border border-amber-400/20">
-                  12.0%
-                </span>
-              </div>
-              <p class="text-zinc-400 text-xs sm:text-sm line-clamp-2 leading-relaxed">
-                Birra da meditazione complessa e strutturata. Sentori di frutta secca, fichi, prugna e calore alcolico
-                vellutato.
-              </p>
-              <div class="pt-2 border-t border-pub-border/70 flex flex-wrap items-center justify-between gap-2">
-                <span class="text-[11px] font-bold text-zinc-500 uppercase tracking-widest">Spina CO2</span>
-                <div class="flex items-center gap-2.5 text-xs text-zinc-300">
-                  <span>Picc <strong class="text-pop-yellow font-bold">€4.00</strong></span>
-                  <span class="text-zinc-600">•</span>
-                  <span>Med <strong class="text-pop-yellow font-bold">€6.00</strong></span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Tap 7: TOO MUCH OMBRE -->
-          <div
-            data-delay="0" class="beer-card scroll-reveal bg-pub-card hover:bg-pub-cardHover rounded-2xl p-5 border border-pub-border transition-all duration-300 shadow-xl flex flex-col sm:flex-row gap-5 items-start relative group"
-            data-category="pompa">
-            <div
-              class="relative shrink-0 w-32 h-32 flex items-center justify-center group-hover:scale-105 group-hover:-rotate-2 transition-transform overflow-hidden">
-              <span
-                class="absolute -top-1 -right-1 bg-pop-cyan text-black text-[9px] font-black uppercase px-2 py-0.5 rounded border border-black z-10">
-                #07 TAP
-              </span>
-              <img src="assets/beers/too_much_ombre.png" alt="Too Much Ombre DDH Pale Ale D.B. Brew" class="w-full h-full object-contain p-0.5 drop-shadow-md group-hover:scale-110 transition-transform duration-300" loading="lazy" />
-            </div>
-            <div class="flex-1 space-y-2.5 w-full">
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <div class="flex items-center gap-2">
-                  <h3
-                    class="font-display text-2xl tracking-wide text-white group-hover:text-pop-yellow transition-colors">
-                    TOO MUCH OMBRE
-                  </h3>
-                  <span
-                    class="sticker-badge bg-pop-cyan text-black text-[11px] font-black uppercase px-2 py-0.5 rounded">
-                    DDH Pale Ale
-                  </span>
-                </div>
-                <span
-                  class="text-xs font-bold text-amber-400 bg-amber-400/10 px-2 py-0.5 rounded border border-amber-400/20">
-                  3.8%
-                </span>
-              </div>
-              <p class="text-zinc-400 text-xs sm:text-sm line-clamp-2 leading-relaxed">
-                Double Dry Hopped Pale Ale servita a pompa inglese tradizionale. Gradazione leggera, beva compulsiva e
-                profumi tropicali intensi.
-              </p>
-              <div class="pt-2 border-t border-pub-border/70 flex flex-wrap items-center justify-between gap-2">
-                <span class="text-[11px] font-bold text-pop-cyan uppercase tracking-widest">Pompa Inglese</span>
-                <div class="flex items-center gap-2.5 text-xs text-zinc-300">
-                  <span>Picc <strong class="text-pop-yellow font-bold">€4.00</strong></span>
-                  <span class="text-zinc-600">•</span>
-                  <span>Med <strong class="text-pop-yellow font-bold">€6.00</strong></span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Tap 8: OLD BOY -->
-          <div
-            data-delay="100" class="beer-card scroll-reveal bg-pub-card hover:bg-pub-cardHover rounded-2xl p-5 border border-pub-border transition-all duration-300 shadow-xl flex flex-col sm:flex-row gap-5 items-start relative group"
-            data-category="pompa">
-            <div
-              class="relative shrink-0 w-32 h-32 flex items-center justify-center group-hover:scale-105 group-hover:rotate-2 transition-transform overflow-hidden">
-              <span
-                class="absolute -top-1 -right-1 bg-pop-lime text-black text-[9px] font-black uppercase px-2 py-0.5 rounded border border-black z-10">
-                #08 TAP
-              </span>
-              <img src="assets/beers/old_boy.png" alt="Old Boy English Bitter D.B. Brew" class="w-full h-full object-contain p-0.5 drop-shadow-md group-hover:scale-110 transition-transform duration-300" loading="lazy" />
-            </div>
-            <div class="flex-1 space-y-2.5 w-full">
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <div class="flex items-center gap-2">
-                  <h3
-                    class="font-display text-2xl tracking-wide text-white group-hover:text-pop-yellow transition-colors">
-                    OLD BOY
-                  </h3>
-                  <span
-                    class="sticker-badge bg-pop-lime text-black text-[11px] font-black uppercase px-2 py-0.5 rounded">
-                    English Bitter
-                  </span>
-                </div>
-                <span
-                  class="text-xs font-bold text-amber-400 bg-amber-400/10 px-2 py-0.5 rounded border border-amber-400/20">
-                  3.5%
-                </span>
-              </div>
-              <p class="text-zinc-400 text-xs sm:text-sm line-clamp-2 leading-relaxed">
-                Tradizionale Bitter inglese servita senza CO2 forzata tramite pompa a mano. Note terrose, toffee e
-                finale delicatamente amaro.
-              </p>
-              <div class="pt-2 border-t border-pub-border/70 flex flex-wrap items-center justify-between gap-2">
-                <span class="text-[11px] font-bold text-pop-lime uppercase tracking-widest">Pompa Inglese</span>
-                <div class="flex items-center gap-2.5 text-xs text-zinc-300">
-                  <span>Picc <strong class="text-pop-yellow font-bold">€3.50</strong></span>
-                  <span class="text-zinc-600">•</span>
-                  <span>Med <strong class="text-pop-yellow font-bold">€5.50</strong></span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-
-        <div class="mt-8 p-4 rounded-xl bg-black/40 border border-white/5 text-center text-xs text-zinc-500">
-          Gli aggiornamenti della pagina potrebbero non essere sempre collegati alla reale disponibilità delle birre in
-          locale per motivi tecnici. Chiedi al personale per conoscere la disponibilità attuale delle birre.
-        </div>
-
-        <!-- Takeaway beers callout banner -->
-        <div
-          class="mt-8 p-6 rounded-2xl bg-gradient-to-r from-[#171a24] to-[#12141c] border border-pub-border flex flex-col md:flex-row items-center justify-between gap-4">
-          <div class="flex items-center gap-4">
-            <div
-              class="w-12 h-12 rounded-xl bg-pop-yellow text-black flex items-center justify-center font-display text-2xl font-bold shadow-pop-sm">
-              CAN
-            </div>
-            <div>
-              <h4 class="font-bold text-white text-base">Vuoi portare le birre D.B.Brew a casa?</h4>
-              <p class="text-zinc-400 text-xs sm:text-sm">Tutte le birre in lattina da 33cl e 44cl sono disponibili per
-                asporto al banco con sconto taproom.</p>
-            </div>
-          </div>
-          <button onclick="openBookingModal('Asporto Birre')"
-            class="sticker-badge bg-white text-black px-5 py-2.5 rounded-xl font-bold text-xs uppercase tracking-wider hover:bg-zinc-200">
-            Richiedi Info Asporto
-          </button>
+        <!-- Lista editoriale dei piatti -->
+        <div id="kitchenListContainer" class="mt-4">
+          <!-- Popolato dinamicamente via js/app.js -->
         </div>
 
       </div>
     </section>
 
-    <!-- FOOD MENU SECTION (DA ASSETS/MENU 1 - 5) -->
-    <section id="menu" class="py-20 relative overflow-hidden">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- =======================================================================
+         DIVISORE CINETICO NETTO DI CAMBIO MONDO (CUCINA -> BIRRIFICIO D.B.BREW)
+         ======================================================================= -->
+    <div id="kineticDivider" class="relative bg-accent text-ink border-y-2 border-ink overflow-hidden py-7 sm:py-9 select-none" aria-hidden="true">
+      <div class="absolute inset-y-0 left-0 w-10 sm:w-20 halftone-strip opacity-30 pointer-events-none z-10"></div>
+      <div class="absolute inset-y-0 right-0 w-10 sm:w-20 halftone-strip opacity-30 pointer-events-none z-10"></div>
 
-        <div class="text-center max-w-3xl mx-auto space-y-3 mb-10 scroll-reveal">
-          <div
-            class="inline-flex items-center gap-2 sticker-badge bg-pop-pink text-white text-xs font-black uppercase px-3 py-1 rounded-lg">
-            Double B Kitchen
-          </div>
-          <h2 class="font-display text-4xl sm:text-5xl md:text-6xl text-white tracking-wide uppercase leading-none">
-            IL NOSTRO FOOD MENU COMPLETO
-          </h2>
-          <p class="text-zinc-300 text-sm sm:text-base leading-relaxed">
-            Maciniamo la carne ogni giorno, esclusivamente Chuck Roll di Angus irlandese certificato dell'allevamento
-            Ashbourne. Tutti i panini sono accompagnati da patatine fritte e pane buns fatto artigianalmente da noi.
-            Shokupan, club sandwich e toast preparati con farine integrali e semi.
-          </p>
-          <div
-            class="inline-block bg-amber-400/10 border border-amber-400/30 px-4 py-1.5 rounded-full text-xs font-bold text-amber-400 uppercase tracking-wider">
-            Cucina operativa fino alle 22:00 • Pranzo Lun-Ven 12:00-14:00
-          </div>
+      <div class="space-y-1 sm:space-y-2">
+        <div id="kineticRow1" class="kinetic-track font-display text-3xl sm:text-5xl lg:text-6xl tracking-tight uppercase leading-none">
+          D.B.BREW · BREWING FOR MIRACLE SINCE 2018 · 350 LITRI · D.B.BREW · BREWING FOR MIRACLE SINCE 2018 · 350 LITRI · D.B.BREW · BREWING FOR MIRACLE SINCE 2018
         </div>
-
-        <!-- Food category tabs (7 tabs for full coverage) -->
-        <div class="flex items-center justify-center mb-10 scroll-reveal" data-delay="100">
-          <div
-            class="inline-flex p-1.5 rounded-2xl bg-pub-card border border-pub-border overflow-x-auto max-w-full gap-1">
-            <button onclick="switchFoodTab('burgers200')" id="tabBtn-burgers200"
-              class="food-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold uppercase tracking-wider transition-all bg-pop-yellow text-black shadow-pop-sm whitespace-nowrap">
-              01. Hamburger 200g
-            </button>
-            <button onclick="switchFoodTab('smash')" id="tabBtn-smash"
-              class="food-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold uppercase tracking-wider transition-all text-zinc-400 hover:text-white whitespace-nowrap">
-              02. Smashburger 100g
-            </button>
-            <button onclick="switchFoodTab('sandwich')" id="tabBtn-sandwich"
-              class="food-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold uppercase tracking-wider transition-all text-zinc-400 hover:text-white whitespace-nowrap">
-              03. Shokupan, Club & Toast
-            </button>
-            <button onclick="switchFoodTab('fritti')" id="tabBtn-fritti"
-              class="food-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold uppercase tracking-wider transition-all text-zinc-400 hover:text-white whitespace-nowrap">
-              04. Fritti & Sfizi (12)
-            </button>
-            <button onclick="switchFoodTab('cucina')" id="tabBtn-cucina"
-              class="food-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold uppercase tracking-wider transition-all text-zinc-400 hover:text-white whitespace-nowrap">
-              05. Carne & Insalate
-            </button>
-            <button onclick="switchFoodTab('dolci')" id="tabBtn-dolci"
-              class="food-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold uppercase tracking-wider transition-all text-zinc-400 hover:text-white whitespace-nowrap">
-              06. Dolci & Salse
-            </button>
-            <button onclick="switchFoodTab('bar')" id="tabBtn-bar"
-              class="food-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold uppercase tracking-wider transition-all text-zinc-400 hover:text-white whitespace-nowrap">
-              07. Bar, Vini & Aperitivi
-            </button>
-          </div>
+        <div id="kineticRow2" class="kinetic-track font-display text-2xl sm:text-4xl lg:text-5xl tracking-tight uppercase leading-none opacity-85">
+          6 SPINE CO2 · 2 POMPE INGLESI · ZERO FILTRAZIONE · 6 SPINE CO2 · 2 POMPE INGLESI · ZERO FILTRAZIONE · 6 SPINE CO2 · 2 POMPE INGLESI · ZERO FILTRAZIONE
         </div>
+      </div>
+    </div>
 
-        <!-- ------------------------------------------------------------------ -->
-        <!-- PANEL 1: HAMBURGER 200GR (ANGUS ASHBOURNE) -->
-        <!-- ------------------------------------------------------------------ -->
-        <div id="foodPanel-burgers200" class="food-panel grid grid-cols-1 md:grid-cols-2 gap-6">
+    <!-- =======================================================================
+         SEZIONE 2 — BERE & D.B.BREW (MONDO BIRRIFICIO COMPLETAMENTE DISTINTO)
+         ======================================================================= -->
+    <section id="dbbrew" class="scroll-mt-16">
 
-          <!-- FEATURED SPECIAL: JUICY LUCY (WITH POSTER ART) -->
-          <div
-            class="md:col-span-2 bg-gradient-to-r from-[#181c27] via-pub-card to-[#181c27] p-6 rounded-3xl border-2 border-pop-yellow shadow-2xl flex flex-col md:flex-row gap-6 items-center">
-            <div
-              class="shrink-0 w-full md:w-56 h-56 rounded-2xl overflow-hidden bg-black border border-pub-border relative group shadow-pop">
-              <img src="assets/menu_3.png" alt="Juicy Lucy Special Burger Double B"
-                class="w-full h-full object-cover group-hover:scale-105 transition-transform" />
-              <span
-                class="absolute top-2 left-2 sticker-badge bg-pop-pink text-white text-[10px] font-black uppercase px-2 py-0.5 rounded">
-                SPECIAL POSTER
-              </span>
-            </div>
-            <div class="flex-1 space-y-3 text-left w-full">
-              <div class="flex flex-wrap items-center justify-between gap-3">
-                <div class="flex items-center gap-2">
-                  <h3 class="font-display text-3xl sm:text-4xl text-white tracking-wide uppercase">
-                    JUICY LUCY
-                  </h3>
-                  <span
-                    class="sticker-badge bg-pop-yellow text-black text-xs font-black uppercase px-2.5 py-0.5 rounded">
-                    ICONIC BURGER
-                  </span>
-                </div>
-                <span class="font-display text-3xl text-pop-yellow">€15.00</span>
-              </div>
-              <p class="text-zinc-200 text-sm sm:text-base leading-relaxed font-medium">
-                Pane buns ricoperto di pecorino romano, hamburger 200gr ripieno di pecorino sardo semi stagionato,
-                guanciale Fiorucci croccante, mayo al pepe nero tostato, ovetto all'occhio di bue.
+      <!-- A. BLOCCO MANIFESTO BIRRIFICIO SU GIALLO CADMIO #F5C400 -->
+      <div class="bg-accent text-ink border-b-2 border-ink">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+            <div class="lg:col-span-6 reveal-trigger">
+              <p class="text-xs font-bold tracking-[0.18em] uppercase text-ink/75 mb-2">02 / BIRRIFICIO INDIPENDENTE · DAL 2018</p>
+              <h2 class="font-display text-5xl sm:text-6xl lg:text-7xl tracking-tight uppercase leading-[0.92]">
+                <span class="reveal-mask"><span class="reveal-line">D.B.BREW</span></span>
+              </h2>
+              <p class="mt-5 font-display text-lg sm:text-xl uppercase tracking-tight text-ink/85">
+                &ldquo;Non facciamo birra per tutti. La facciamo per chi ama il vero gusto.&rdquo;
               </p>
-              <div class="pt-3 border-t border-pub-border/70 flex flex-wrap items-center justify-between gap-2 text-xs">
-                <button
-                  onclick="openAllergenModal('JUICY LUCY', 'Buns con pecorino romano, hamburger 200g ripieno pecorino sardo, guanciale Fiorucci, mayo al pepe, ovetto all'occhio. Patatine incluse.', '€15.00', ['1', '3', '7', '11'])"
-                  class="text-pop-yellow hover:text-white font-bold uppercase tracking-wider flex items-center gap-1">
-                  Scheda & Allergeni &rarr;
+            </div>
+
+            <div class="lg:col-span-6 space-y-4 text-base sm:text-lg font-medium leading-relaxed text-ink/90">
+              <p>
+                Il nostro microbirrificio nasce nel <strong>2018</strong> a Zero Branco su un impianto di produzione da <strong>350 litri</strong>: piccole cotte sempre fresche, zero filtrazione e zero pastorizzazione chimica.
+              </p>
+              <p>
+                Qui ogni pinta ha un nome, una storia e un'illustrazione pop-art creata ad hoc per esprimere la sua anima gustativa — spillata su bicchieri specifici sgrassati a freddo, sia alla spina CO2 che a pompa inglese tradizionale.
+              </p>
+            </div>
+          </div>
+
+          <!-- 3 Dati chiave tipografici giganti -->
+          <div class="mt-14 pt-10 border-t-2 border-ink/20 grid grid-cols-1 sm:grid-cols-3 gap-8 sm:gap-10">
+            <div class="stagger-item">
+              <div class="font-display text-5xl sm:text-6xl tracking-tight tnum leading-none">350 L</div>
+              <div class="mt-2 text-sm font-bold uppercase tracking-wider text-ink/80">Impianto artigianale</div>
+            </div>
+            <div class="stagger-item">
+              <div class="font-display text-5xl sm:text-6xl tracking-tight tnum leading-none">2018</div>
+              <div class="mt-2 text-sm font-bold uppercase tracking-wider text-ink/80">Brewing for Miracle</div>
+            </div>
+            <div class="stagger-item">
+              <div class="font-display text-5xl sm:text-6xl tracking-tight tnum leading-none">6 + 2</div>
+              <div class="mt-2 text-sm font-bold uppercase tracking-wider text-ink/80">Spine CO2 e Pompe inglesi</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- B. LAVAGNA TAPLIST SU FONDO SCURISSIMO #090807 CON FILETTI GIALLI -->
+      <div class="bg-taproom py-16 sm:py-24 border-b border-accent/40">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8">
+
+          <div class="border border-accent/50 p-6 sm:p-10 lg:p-12 bg-taproom">
+
+            <!-- Intestazione Lavagna -->
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-8 border-b border-accent/40">
+              <div class="reveal-trigger">
+                <p class="text-xs font-bold tracking-[0.18em] uppercase text-accent mb-2">TAPLIST DEL PUB</p>
+                <h3 class="font-display text-3xl sm:text-5xl tracking-tight text-paper uppercase">
+                  <span class="reveal-mask"><span class="reveal-line">BERE ALLA SPINA</span></span>
+                </h3>
+              </div>
+              <p class="text-xs sm:text-sm text-muted">
+                Clicca su una birra per aprire le note di degustazione e la gradazione alcolica.
+              </p>
+            </div>
+
+            <!-- BLOCCO A: ALLE SPINE CO2 (6 LINEE) -->
+            <div class="mt-10">
+              <div class="flex items-baseline justify-between pb-3 border-b border-accent/30">
+                <h4 class="font-display text-lg sm:text-xl tracking-wide text-accent uppercase">A. ALLE SPINE CO2 (6 LINEE)</h4>
+                <span class="text-xs font-semibold uppercase tracking-wider text-muted tnum">Piccola / Media</span>
+              </div>
+              <div id="taplistSpine">
+                <!-- Popolato via js/app.js -->
+              </div>
+            </div>
+
+            <!-- BLOCCO B: A POMPA INGLESE (2 POMPE) -->
+            <div class="mt-14">
+              <div class="flex items-baseline justify-between pb-3 border-b border-crimson/50">
+                <h4 class="font-display text-lg sm:text-xl tracking-wide text-paper uppercase flex items-center gap-3">
+                  <span>B. A POMPA INGLESE (2 POMPE)</span>
+                  <span class="text-[11px] font-sans font-bold tracking-widest uppercase px-2 py-0.5 bg-crimson text-paper">POMPA</span>
+                </h4>
+                <span class="text-xs font-semibold uppercase tracking-wider text-muted tnum">Piccola / Media</span>
+              </div>
+              <div id="taplistPompe">
+                <!-- Popolato via js/app.js -->
+              </div>
+            </div>
+
+            <!-- TOGGLE ALTRE PRODUZIONI A ROTAZIONE D.B.BREW (7) -->
+            <div class="mt-12 pt-8 border-t border-accent/25">
+              <button type="button" id="rotatingToggleBtn" onclick="toggleRotatingBeers()" aria-expanded="false"
+                class="w-full sm:w-auto flex items-center justify-between sm:justify-start gap-4 text-sm font-bold text-accent hover:text-paper transition-colors">
+                <span>Vedi le altre produzioni a rotazione D.B.Brew (7)</span>
+                <span id="rotatingToggleIcon" class="text-lg leading-none transition-transform duration-300">+</span>
+              </button>
+
+              <div id="rotatingBeersAccordion" class="accordion-content">
+                <div class="accordion-inner">
+                  <ul id="rotatingBeersList" class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-x-10 divide-y divide-hairline border-t border-b border-hairline text-sm">
+                    <!-- Popolato via js/app.js con artwork originali -->
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Callout Lattine da Asporto -->
+              <div class="mt-8 p-5 sm:p-6 bg-surface border border-accent/35 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                  <p class="text-xs font-bold uppercase tracking-widest text-accent mb-1">ASPORTO TAPROOM · LATTINE 33CL &amp; 44CL</p>
+                  <p class="text-sm sm:text-base text-paper font-semibold">Vuoi portare le birre D.B.Brew a casa?</p>
+                  <p class="text-xs sm:text-sm text-muted mt-0.5">Tutte le birre in lattina da 33cl e 44cl sono disponibili per asporto al banco con sconto taproom.</p>
+                </div>
+                <button type="button" onclick="requestBeerTakeaway()"
+                  class="magnetic-btn shrink-0 px-5 py-3 bg-accent text-ink font-bold text-xs sm:text-sm tracking-tight hover:bg-paper rounded-none">
+                  Richiedi Info Asporto →
                 </button>
-                <span class="text-zinc-400 font-mono">Patatine fritte e buns fatti da noi inclusi</span>
               </div>
-            </div>
-          </div>
 
-          <!-- CLASSICO -->
-          <div
-            class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border hover:border-amber-400/40 transition-all flex flex-col justify-between space-y-4">
-            <div class="space-y-2">
-              <div class="flex items-start justify-between gap-3">
-                <h3 class="font-display text-2xl text-white tracking-wide uppercase">
-                  CLASSICO
-                </h3>
-                <span class="font-display text-2xl text-pop-yellow">€14.00</span>
-              </div>
-              <p class="text-zinc-400 text-sm leading-relaxed">
-                Hamburger di manzo Angus 200gr, lattuga fresca croccante, pomodoro maturo, formaggio cheddar filante.
+              <p class="mt-6 text-xs sm:text-sm text-muted leading-relaxed">
+                Gli aggiornamenti della pagina potrebbero non essere sempre collegati alla reale disponibilità delle birre in locale per motivi tecnici. Chiedi al personale cosa sta scorrendo stasera.
               </p>
             </div>
-            <div class="flex items-center justify-between pt-3 border-t border-pub-border/70 text-xs">
-              <button
-                onclick="openAllergenModal('CLASSICO', 'Hamburger manzo Angus 200g, lattuga, pomodoro, cheddar. Con patatine fritte e pane buns fatto da noi.', '€14.00', ['1', '3', '7', '11'])"
-                class="text-zinc-400 hover:text-pop-yellow font-bold uppercase tracking-wider">
-                Scheda & Allergeni &rarr;
-              </button>
-              <span class="text-zinc-500 font-mono">Angus 200g • Patatine incluse</span>
-            </div>
-          </div>
 
-          <!-- TROPEA -->
-          <div
-            class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border hover:border-amber-400/40 transition-all flex flex-col justify-between space-y-4">
-            <div class="space-y-2">
-              <div class="flex items-start justify-between gap-3">
-                <h3 class="font-display text-2xl text-white tracking-wide uppercase">
-                  TROPEA
-                </h3>
-                <span class="font-display text-2xl text-pop-yellow">€14.00</span>
-              </div>
-              <p class="text-zinc-400 text-sm leading-relaxed">
-                Hamburger di manzo Angus 200gr, cipolla di Tropea caramellata, blue cheese cremoso, bacon croccante,
-                salsa guacamole fresca.
-              </p>
-            </div>
-            <div class="flex items-center justify-between pt-3 border-t border-pub-border/70 text-xs">
-              <button
-                onclick="openAllergenModal('TROPEA', 'Hamburger manzo Angus 200g, cipolla Tropea caramellata, blue cheese, bacon, guacamole. Patatine incluse.', '€14.00', ['1', '3', '7', '11'])"
-                class="text-zinc-400 hover:text-pop-yellow font-bold uppercase tracking-wider">
-                Scheda & Allergeni &rarr;
-              </button>
-              <span class="sticker-badge bg-pop-cyan text-black text-[10px] font-black px-2 py-0.5 rounded">BLUE
-                CHEESE</span>
-            </div>
           </div>
-
-          <!-- PULLED PORK -->
-          <div
-            class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border hover:border-amber-400/40 transition-all flex flex-col justify-between space-y-4">
-            <div class="space-y-2">
-              <div class="flex items-start justify-between gap-3">
-                <h3 class="font-display text-2xl text-white tracking-wide uppercase">
-                  PULLED PORK
-                </h3>
-                <span class="font-display text-2xl text-pop-yellow">€14.00</span>
-              </div>
-              <p class="text-zinc-400 text-sm leading-relaxed">
-                Spalla di maiale cotta a bassa temperatura e sfilacciata 180 gr, insalata coleslaw di cavolo cappuccio,
-                sesamo tostato.
-              </p>
-            </div>
-            <div class="flex items-center justify-between pt-3 border-t border-pub-border/70 text-xs">
-              <button
-                onclick="openAllergenModal('PULLED PORK', 'Spalla di maiale sfilacciata 180g cotta a bassa temperatura, coleslaw, sesamo tostato. Patatine incluse.', '€14.00', ['1', '3', '7', '9', '11'])"
-                class="text-zinc-400 hover:text-pop-yellow font-bold uppercase tracking-wider">
-                Scheda & Allergeni &rarr;
-              </button>
-              <span class="sticker-badge bg-pop-orange text-white text-[10px] font-black px-2 py-0.5 rounded">LOW &
-                SLOW</span>
-            </div>
-          </div>
-
-          <!-- NASHVILLE -->
-          <div
-            class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border hover:border-amber-400/40 transition-all flex flex-col justify-between space-y-4">
-            <div class="space-y-2">
-              <div class="flex items-start justify-between gap-3">
-                <h3 class="font-display text-2xl text-white tracking-wide uppercase">
-                  NASHVILLE
-                </h3>
-                <span class="font-display text-2xl text-pop-yellow">€14.00</span>
-              </div>
-              <p class="text-zinc-400 text-sm leading-relaxed">
-                Sovracoscia di pollo panato con cornflakes croccanti, glassata con salsa al burro spicy, coleslaw di
-                cappuccio e cipolla di Tropea, mayo spicy.
-              </p>
-            </div>
-            <div class="flex items-center justify-between pt-3 border-t border-pub-border/70 text-xs">
-              <button
-                onclick="openAllergenModal('NASHVILLE', 'Sovracoscia di pollo panato cornflakes, glassa burro spicy, coleslaw, mayo spicy. Patatine incluse.', '€14.00', ['1', '3', '7', '9', '11'])"
-                class="text-zinc-400 hover:text-pop-yellow font-bold uppercase tracking-wider">
-                Scheda & Allergeni &rarr;
-              </button>
-              <span class="sticker-badge bg-pop-pink text-white text-[10px] font-black px-2 py-0.5 rounded">SPICY
-                CRUNCH</span>
-            </div>
-          </div>
-
-          <!-- RAW -->
-          <div
-            class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border hover:border-amber-400/40 transition-all flex flex-col justify-between space-y-4">
-            <div class="space-y-2">
-              <div class="flex items-start justify-between gap-3">
-                <h3 class="font-display text-2xl text-white tracking-wide uppercase">
-                  RAW (TARTARE BURGER)
-                </h3>
-                <span class="font-display text-2xl text-pop-yellow">€15.00</span>
-              </div>
-              <p class="text-zinc-400 text-sm leading-relaxed">
-                Tartare di manzo fresco 180gr battuta al coltello, stracciatella di burrata fresca, zucchine marinate,
-                senape al miele delicata.
-              </p>
-            </div>
-            <div class="flex items-center justify-between pt-3 border-t border-pub-border/70 text-xs">
-              <button
-                onclick="openAllergenModal('RAW', 'Tartare di manzo 180g, stracciatella di burrata, zucchine marinate, senape al miele. Patatine incluse.', '€15.00', ['1', '3', '4', '7', '9', '11'])"
-                class="text-zinc-400 hover:text-pop-yellow font-bold uppercase tracking-wider">
-                Scheda & Allergeni &rarr;
-              </button>
-              <span class="sticker-badge bg-pop-lime text-black text-[10px] font-black px-2 py-0.5 rounded">TARTARE
-                180G</span>
-            </div>
-          </div>
-
-          <!-- Burger note banner -->
-          <div class="md:col-span-2 p-4 rounded-xl bg-black/40 border border-white/10 text-xs text-zinc-400 space-y-1">
-            <p><strong>* NOTA CUCINA:</strong> A richiesta l'hamburger di manzo può essere sostituito da un hamburger di
-              maccheroni al formaggio o patty vegetariano di piselli. Vista l'affluenza nel fine settimana, non
-              effettuiamo modifiche ai panini se non per rimuovere ingredienti.</p>
-            <p>Disponibile pane per celiaci su richiesta (+ € 1). Tutti i panini sono accompagnati da patatine fritte e
-              pane buns fatto artigianalmente da noi.</p>
-          </div>
-
         </div>
-
-        <!-- ------------------------------------------------------------------ -->
-        <!-- PANEL 2: SMASHBURGER 100GR -->
-        <!-- ------------------------------------------------------------------ -->
-        <div id="foodPanel-smash" class="food-panel hidden grid grid-cols-1 md:grid-cols-2 gap-6">
-
-          <!-- DOUBLE B CRISPY -->
-          <div class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border space-y-4 flex flex-col justify-between">
-            <div class="space-y-2">
-              <div class="flex items-start justify-between gap-3">
-                <h3 class="font-display text-2xl text-white tracking-wide uppercase">
-                  DOUBLE B CRISPY
-                </h3>
-                <span class="font-display text-2xl text-pop-yellow">€15.00</span>
-              </div>
-              <p class="text-zinc-400 text-sm leading-relaxed">
-                Doppio hamburger di manzo da 100gr smashato su piastra rovente, doppio cheddar fuso, doppio bacon
-                croccante, pickled onion (cipolla marinata), salsa 1000 island (Cannery Row).
-              </p>
-            </div>
-            <div class="flex items-center justify-between pt-3 border-t border-pub-border/70 text-xs">
-              <button
-                onclick="openAllergenModal('DOUBLE B CRISPY', 'Doppio hamburger manzo 100g, doppio cheddar, doppio bacon, pickled onion, salsa 1000 island Cannery Row. Con patatine fritte.', '€15.00', ['1', '3', '7', '9', '11'])"
-                class="text-zinc-400 hover:text-pop-yellow font-bold uppercase tracking-wider">
-                Scheda & Allergeni &rarr;
-              </button>
-              <span class="sticker-badge bg-pop-yellow text-black text-[10px] font-black px-2 py-0.5 rounded">BEST
-                SMASH</span>
-            </div>
-          </div>
-
-          <!-- DOUBLE OKLAHOMA -->
-          <div class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border space-y-4 flex flex-col justify-between">
-            <div class="space-y-2">
-              <div class="flex items-start justify-between gap-3">
-                <h3 class="font-display text-2xl text-white tracking-wide uppercase">
-                  DOUBLE OKLAHOMA
-                </h3>
-                <span class="font-display text-2xl text-pop-yellow">€15.00</span>
-              </div>
-              <p class="text-zinc-400 text-sm leading-relaxed">
-                Doppio hamburger di manzo da 100gr smashato direttamente con cipolla bianca finissima sulla carne, white
-                cheddar fondente, cetriolini agrodolci, salsa Smokey Baconnaise (Heinz).
-              </p>
-            </div>
-            <div class="flex items-center justify-between pt-3 border-t border-pub-border/70 text-xs">
-              <button
-                onclick="openAllergenModal('DOUBLE OKLAHOMA', 'Doppio manzo 100g smashato con cipolla bianca, white cheddar, cetriolini, salsa Smokey Baconnaise Heinz. Con patatine fritte.', '€15.00', ['1', '3', '7', '9', '11'])"
-                class="text-zinc-400 hover:text-pop-yellow font-bold uppercase tracking-wider">
-                Scheda & Allergeni &rarr;
-              </button>
-              <span
-                class="sticker-badge bg-pop-cyan text-black text-[10px] font-black px-2 py-0.5 rounded">OKLAHOMA</span>
-            </div>
-          </div>
-
-          <!-- DOUBLE FRIED M -->
-          <div class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border space-y-4 flex flex-col justify-between">
-            <div class="space-y-2">
-              <div class="flex items-start justify-between gap-3">
-                <h3 class="font-display text-2xl text-white tracking-wide uppercase">
-                  DOUBLE FRIED M
-                </h3>
-                <span class="font-display text-2xl text-pop-yellow">€15.00</span>
-              </div>
-              <p class="text-zinc-400 text-sm leading-relaxed">
-                Doppio hamburger di manzo da 100gr smashato, mozzarella fritta croccante dal cuore filante, marmellata
-                rustica di pomodoro merinda e cipolla, melanzana sott'olio homemade.
-              </p>
-            </div>
-            <div class="flex items-center justify-between pt-3 border-t border-pub-border/70 text-xs">
-              <button
-                onclick="openAllergenModal('DOUBLE FRIED M', 'Doppio manzo 100g, mozzarella fritta, marmellata pomodoro merinda e cipolla, melanzana sott\'olio. Con patatine fritte.', '€15.00', ['1', '3', '7', '11'])"
-                class="text-zinc-400 hover:text-pop-yellow font-bold uppercase tracking-wider">
-                Scheda & Allergeni &rarr;
-              </button>
-              <span class="sticker-badge bg-pop-lime text-black text-[10px] font-black px-2 py-0.5 rounded">MOZZARELLA
-                FRITTA</span>
-            </div>
-          </div>
-
-          <!-- DOUBLE FIRE SMASH -->
-          <div class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border space-y-4 flex flex-col justify-between">
-            <div class="space-y-2">
-              <div class="flex items-start justify-between gap-3">
-                <h3 class="font-display text-2xl text-white tracking-wide uppercase">
-                  DOUBLE FIRE SMASH
-                </h3>
-                <span class="font-display text-2xl text-pop-yellow">€15.00</span>
-              </div>
-              <p class="text-zinc-400 text-sm leading-relaxed">
-                Doppio hamburger di manzo da 100gr smashato, frittata dorata, bacon jam saporita, doppio cheddar,
-                jalapenos piccanti, rucola, maionese al gochujang.
-              </p>
-            </div>
-            <div class="flex items-center justify-between pt-3 border-t border-pub-border/70 text-xs">
-              <button
-                onclick="openAllergenModal('DOUBLE FIRE SMASH', 'Doppio manzo 100g, frittata, bacon jam, doppio cheddar, jalapenos, rucola, mayo gochujang. Con patatine fritte.', '€15.00', ['1', '3', '7', '11'])"
-                class="text-zinc-400 hover:text-pop-yellow font-bold uppercase tracking-wider">
-                Scheda & Allergeni &rarr;
-              </button>
-              <span class="sticker-badge bg-pop-pink text-white text-[10px] font-black px-2 py-0.5 rounded">FIRE
-                SPICY</span>
-            </div>
-          </div>
-
-          <div
-            class="md:col-span-2 p-4 rounded-xl bg-black/40 border border-white/10 text-xs text-zinc-400 text-center">
-            Tutti gli smashburger pesano 100gr a patty, sono accompagnati da patatine fritte e pane buns fatto
-            artigianalmente da noi.
-          </div>
-
-        </div>
-
-        <!-- ------------------------------------------------------------------ -->
-        <!-- PANEL 3: SHOKUPAN, CLUBSANDWICH & TOAST -->
-        <!-- ------------------------------------------------------------------ -->
-        <div id="foodPanel-sandwich" class="food-panel hidden grid grid-cols-1 md:grid-cols-2 gap-6">
-
-          <!-- SANDWICH TONNATO -->
-          <div class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border space-y-3">
-            <div class="flex items-start justify-between gap-3">
-              <h3 class="font-display text-2xl text-white tracking-wide uppercase">
-                SANDWICH TONNATO (SHOKUPAN)
-              </h3>
-              <span class="font-display text-2xl text-pop-yellow">€13.50</span>
-            </div>
-            <p class="text-zinc-400 text-sm leading-relaxed">
-              Shokupan fatto da noi tostato con spennellata di burro, petto di pollo cotto a bassa temperatura (CBT),
-              salsa tonnata vellutata, insalatina fresca di cavolo viola e carote.
-            </p>
-            <div class="pt-2 border-t border-pub-border/70 flex justify-between items-center text-xs">
-              <button
-                onclick="openAllergenModal('SANDWICH TONNATO', 'Shokupan fatto da noi al burro, petto di pollo CBT, salsa tonnata, insalatina cavolo viola e carote.', '€13.50', ['1', '3', '4', '7'])"
-                class="text-zinc-400 hover:text-pop-yellow font-bold uppercase tracking-wider">
-                Scheda & Allergeni &rarr;
-              </button>
-              <span
-                class="sticker-badge bg-pop-yellow text-black text-[10px] font-black px-2 py-0.5 rounded">SHOKUPAN</span>
-            </div>
-          </div>
-
-          <!-- SANDWICH MEDITERRANEO -->
-          <div class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border space-y-3">
-            <div class="flex items-start justify-between gap-3">
-              <h3 class="font-display text-2xl text-white tracking-wide uppercase">
-                SANDWICH MEDITERRANEO (SHOKUPAN)
-              </h3>
-              <span class="font-display text-2xl text-pop-yellow">€13.50</span>
-            </div>
-            <p class="text-zinc-400 text-sm leading-relaxed">
-              Shokupan fatto da noi tostato con spennellata di burro, roastbeef all'inglese al punto rosa, rucola
-              selvatica, pomodoro confit, mozzarella di bufala campana DOP, mayo leggera.
-            </p>
-            <div class="pt-2 border-t border-pub-border/70 flex justify-between items-center text-xs">
-              <button
-                onclick="openAllergenModal('SANDWICH MEDITERRANEO', 'Shokupan al burro, roastbeef all\'inglese, rucola, pomodoro confit, bufala DOP, mayo leggera.', '€13.50', ['1', '3', '7'])"
-                class="text-zinc-400 hover:text-pop-yellow font-bold uppercase tracking-wider">
-                Scheda & Allergeni &rarr;
-              </button>
-              <span class="sticker-badge bg-pop-cyan text-black text-[10px] font-black px-2 py-0.5 rounded">BUFALA
-                DOP</span>
-            </div>
-          </div>
-
-          <!-- SANDWICH GRECO -->
-          <div class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border space-y-3">
-            <div class="flex items-start justify-between gap-3">
-              <h3 class="font-display text-2xl text-white tracking-wide uppercase">
-                SANDWICH GRECO (SHOKUPAN)
-              </h3>
-              <span class="font-display text-2xl text-pop-yellow">€14.00</span>
-            </div>
-            <p class="text-zinc-400 text-sm leading-relaxed">
-              Shokupan fatto da noi tostato al burro, salmone affumicato, salsa tzatziki artigianale, stracciatella di
-              burrata fresca, avocado e insalata gentile.
-            </p>
-            <div class="pt-2 border-t border-pub-border/70 flex justify-between items-center text-xs">
-              <button
-                onclick="openAllergenModal('SANDWICH GRECO', 'Shokupan al burro, salmone affumicato, salsa tzatziki, stracciatella di burrata, avocado, insalata gentile.', '€14.00', ['1', '3', '4', '7'])"
-                class="text-zinc-400 hover:text-pop-yellow font-bold uppercase tracking-wider">
-                Scheda & Allergeni &rarr;
-              </button>
-              <span class="sticker-badge bg-pop-lime text-black text-[10px] font-black px-2 py-0.5 rounded">SALMONE &
-                AVOCADO</span>
-            </div>
-          </div>
-
-          <!-- CLUB CLASSICO -->
-          <div class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border space-y-3">
-            <div class="flex items-start justify-between gap-3">
-              <h3 class="font-display text-2xl text-white tracking-wide uppercase">
-                CLUB CLASSICO
-              </h3>
-              <span class="font-display text-2xl text-pop-yellow">€13.00</span>
-            </div>
-            <p class="text-zinc-400 text-sm leading-relaxed">
-              Pane in cassetta con farine integrali e semi fatto da noi, prosciutto cotto alla brace di prima scelta,
-              pomodoro fresco, lattuga, frittata, cheddar filante.
-            </p>
-            <div class="pt-2 border-t border-pub-border/70 flex justify-between items-center text-xs">
-              <button
-                onclick="openAllergenModal('CLUB CLASSICO', 'Pane in cassetta farine integrali e semi fatto da noi, cotto alla brace, pomodoro, lattuga, frittata, cheddar.', '€13.00', ['1', '3', '7', '11', '13'])"
-                class="text-zinc-400 hover:text-pop-yellow font-bold uppercase tracking-wider">
-                Scheda & Allergeni &rarr;
-              </button>
-              <span class="text-zinc-500 font-mono">Pane ai Semi Homemade</span>
-            </div>
-          </div>
-
-          <!-- CLUB SUNNY -->
-          <div class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border space-y-3">
-            <div class="flex items-start justify-between gap-3">
-              <h3 class="font-display text-2xl text-white tracking-wide uppercase">
-                CLUB SUNNY
-              </h3>
-              <span class="font-display text-2xl text-pop-yellow">€14.00</span>
-            </div>
-            <p class="text-zinc-400 text-sm leading-relaxed">
-              Pane in cassetta con farine integrali e semi fatto da noi, roastbeef all'inglese al punto rosa, white
-              cheddar, frittata, zucchine ai ferri, crema di peperoni arrostiti.
-            </p>
-            <div class="pt-2 border-t border-pub-border/70 flex justify-between items-center text-xs">
-              <button
-                onclick="openAllergenModal('CLUB SUNNY', 'Pane ai semi fatto da noi, roastbeef all\'inglese, white cheddar, frittata, zucchine ai ferri, crema peperoni.', '€14.00', ['1', '3', '7', '11', '13'])"
-                class="text-zinc-400 hover:text-pop-yellow font-bold uppercase tracking-wider">
-                Scheda & Allergeni &rarr;
-              </button>
-              <span
-                class="sticker-badge bg-pop-orange text-white text-[10px] font-black px-2 py-0.5 rounded">ROASTBEEF</span>
-            </div>
-          </div>
-
-          <!-- TOAST CLASSICO -->
-          <div class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border space-y-3">
-            <div class="flex items-start justify-between gap-3">
-              <h3 class="font-display text-2xl text-white tracking-wide uppercase">
-                TOAST CLASSICO
-              </h3>
-              <span class="font-display text-2xl text-pop-yellow">€7.50</span>
-            </div>
-            <p class="text-zinc-400 text-sm leading-relaxed">
-              Maxi pane in cassetta con farine integrali e semi fatto da noi, prosciutto cotto alla brace, formaggio
-              cheddar filante.
-            </p>
-            <div class="pt-2 border-t border-pub-border/70 flex justify-between items-center text-xs">
-              <button
-                onclick="openAllergenModal('TOAST CLASSICO', 'Pane in cassetta farine integrali e semi fatto da noi, prosciutto cotto alla brace, cheddar.', '€7.50', ['1', '3', '7', '11', '13'])"
-                class="text-zinc-400 hover:text-pop-yellow font-bold uppercase tracking-wider">
-                Scheda & Allergeni &rarr;
-              </button>
-              <span class="text-zinc-500 font-mono">Cotto alla Brace</span>
-            </div>
-          </div>
-
-          <!-- TOAST SUCATO -->
-          <div class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border space-y-3">
-            <div class="flex items-start justify-between gap-3">
-              <h3 class="font-display text-2xl text-white tracking-wide uppercase">
-                TOAST SUCATO
-              </h3>
-              <span class="font-display text-2xl text-pop-yellow">€8.00</span>
-            </div>
-            <p class="text-zinc-400 text-sm leading-relaxed">
-              Maxi pane in cassetta con farine integrali e semi fatto da noi, porchetta nostrana croccante, zucchine ai
-              ferri, gorgonzola fondente.
-            </p>
-            <div class="pt-2 border-t border-pub-border/70 flex justify-between items-center text-xs">
-              <button
-                onclick="openAllergenModal('TOAST SUCATO', 'Pane ai semi fatto da noi, porchetta, zucchine ai ferri, gorgonzola.', '€8.00', ['1', '3', '7', '11', '13'])"
-                class="text-zinc-400 hover:text-pop-yellow font-bold uppercase tracking-wider">
-                Scheda & Allergeni &rarr;
-              </button>
-              <span
-                class="sticker-badge bg-pop-lime text-black text-[10px] font-black px-2 py-0.5 rounded">PORCHETTA</span>
-            </div>
-          </div>
-
-          <!-- PULLED TOAST -->
-          <div class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border space-y-3">
-            <div class="flex items-start justify-between gap-3">
-              <h3 class="font-display text-2xl text-white tracking-wide uppercase">
-                PULLED TOAST
-              </h3>
-              <span class="font-display text-2xl text-pop-yellow">€8.50</span>
-            </div>
-            <p class="text-zinc-400 text-sm leading-relaxed">
-              Maxi pane in cassetta con farine integrali e semi fatto da noi, pulled pork sfilacciato, doppio cheddar
-              fuso, bacon croccante.
-            </p>
-            <div class="pt-2 border-t border-pub-border/70 flex justify-between items-center text-xs">
-              <button
-                onclick="openAllergenModal('PULLED TOAST', 'Pane ai semi fatto da noi, pulled pork, doppio cheddar, bacon croccante.', '€8.50', ['1', '3', '7', '11', '13'])"
-                class="text-zinc-400 hover:text-pop-yellow font-bold uppercase tracking-wider">
-                Scheda & Allergeni &rarr;
-              </button>
-              <span class="sticker-badge bg-pop-orange text-white text-[10px] font-black px-2 py-0.5 rounded">PULLED
-                PORK</span>
-            </div>
-          </div>
-
-        </div>
-
-        <!-- ------------------------------------------------------------------ -->
-        <!-- PANEL 4: FRITTI & SFIZI (12 PRODOTTI) -->
-        <!-- ------------------------------------------------------------------ -->
-        <div id="foodPanel-fritti" class="food-panel hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-
-          <div class="bg-pub-card scroll-reveal p-5 rounded-2xl border border-pub-border flex flex-col justify-between space-y-3">
-            <div>
-              <div class="flex justify-between items-start gap-2">
-                <h4 class="font-display text-xl text-white">PATATE FRITTE*</h4>
-                <span class="font-display text-xl text-pop-yellow">€5.00</span>
-              </div>
-              <p class="text-zinc-400 text-xs mt-1">Porzione di patate fritte dorate e croccanti.</p>
-            </div>
-            <button
-              onclick="openAllergenModal('PATATE FRITTE*', 'Patate fritte dorate e croccanti.', '€5.00', ['1', '3', '7'])"
-              class="text-left text-xs font-bold text-zinc-400 hover:text-pop-yellow">Allergeni: [1/3/7] &rarr;</button>
-          </div>
-
-          <div class="bg-pub-card scroll-reveal p-5 rounded-2xl border border-pub-border flex flex-col justify-between space-y-3">
-            <div>
-              <div class="flex justify-between items-start gap-2">
-                <h4 class="font-display text-xl text-white">ANELLI DI CIPOLLA (7 PZ.)</h4>
-                <span class="font-display text-xl text-pop-yellow">€5.00</span>
-              </div>
-              <p class="text-zinc-400 text-xs mt-1">7 anelli di vera cipolla pastellata dorata.</p>
-            </div>
-            <button
-              onclick="openAllergenModal('ANELLI DI CIPOLLA 7PZ.', 'Anelli di cipolla pastellati dorati 7pz.', '€5.00', ['1', '3', '7'])"
-              class="text-left text-xs font-bold text-zinc-400 hover:text-pop-yellow">Allergeni: [1/3/7] &rarr;</button>
-          </div>
-
-          <div class="bg-pub-card scroll-reveal p-5 rounded-2xl border border-pub-border flex flex-col justify-between space-y-3">
-            <div>
-              <div class="flex justify-between items-start gap-2">
-                <h4 class="font-display text-xl text-white">SCAMORZE FRITTE (12 PZ.)</h4>
-                <span class="font-display text-xl text-pop-yellow">€6.00</span>
-              </div>
-              <p class="text-zinc-400 text-xs mt-1">12 bocconcini di scamorza filante panati.</p>
-            </div>
-            <button
-              onclick="openAllergenModal('SCAMORZE FRITTE 12PZ.', 'Bocconcini di scamorza fritti 12pz.', '€6.00', ['1', '3', '7'])"
-              class="text-left text-xs font-bold text-zinc-400 hover:text-pop-yellow">Allergeni: [1/3/7] &rarr;</button>
-          </div>
-
-          <div class="bg-pub-card scroll-reveal p-5 rounded-2xl border border-pub-border flex flex-col justify-between space-y-3">
-            <div>
-              <div class="flex justify-between items-start gap-2">
-                <h4 class="font-display text-xl text-white">OLIVE ASCOLANA* (8 PZ.)</h4>
-                <span class="font-display text-xl text-pop-yellow">€6.00</span>
-              </div>
-              <p class="text-zinc-400 text-xs mt-1">8 olive all'ascolana tradizionali ripiene di carne.</p>
-            </div>
-            <button
-              onclick="openAllergenModal('OLIVE ASCOLANA* 8PZ.', 'Olive ascolane ripiene di carne 8pz.', '€6.00', ['1', '3', '7'])"
-              class="text-left text-xs font-bold text-zinc-400 hover:text-pop-yellow">Allergeni: [1/3/7] &rarr;</button>
-          </div>
-
-          <div class="bg-pub-card scroll-reveal p-5 rounded-2xl border border-pub-border flex flex-col justify-between space-y-3">
-            <div>
-              <div class="flex justify-between items-start gap-2">
-                <h4 class="font-display text-xl text-white">JALAPENOS* AL CHEDDAR (6 PZ.)</h4>
-                <span class="font-display text-xl text-pop-yellow">€6.00</span>
-              </div>
-              <p class="text-zinc-400 text-xs mt-1">6 jalapenos verdi ripieni di cheddar fondente.</p>
-            </div>
-            <button
-              onclick="openAllergenModal('JALAPENOS* RIPIENI DI CHEDDAR 6PZ', 'Jalapenos ripieni di cheddar fondente 6pz.', '€6.00', ['1', '3', '7'])"
-              class="text-left text-xs font-bold text-zinc-400 hover:text-pop-yellow">Allergeni: [1/3/7] &rarr;</button>
-          </div>
-
-          <div class="bg-pub-card scroll-reveal p-5 rounded-2xl border border-pub-border flex flex-col justify-between space-y-3">
-            <div>
-              <div class="flex justify-between items-start gap-2">
-                <h4 class="font-display text-xl text-white">STICK MOZZARELLA ALLA BIRRA</h4>
-                <span class="font-display text-xl text-pop-yellow">€6.00</span>
-              </div>
-              <p class="text-zinc-400 text-xs mt-1">6 stick di mozzarella panati in pastella alla birra.</p>
-            </div>
-            <button
-              onclick="openAllergenModal('STICK MOZZARELLA* ALLA BIRRA 6PZ', 'Stick di mozzarella panati alla birra 6pz.', '€6.00', ['1', '3', '7'])"
-              class="text-left text-xs font-bold text-zinc-400 hover:text-pop-yellow">Allergeni: [1/3/7] &rarr;</button>
-          </div>
-
-          <div class="bg-pub-card scroll-reveal p-5 rounded-2xl border border-pub-border flex flex-col justify-between space-y-3">
-            <div>
-              <div class="flex justify-between items-start gap-2">
-                <h4 class="font-display text-xl text-white">FILETTI DI POLLO SOUTHERN (5 PZ.)</h4>
-                <span class="font-display text-xl text-pop-yellow">€7.00</span>
-              </div>
-              <p class="text-zinc-400 text-xs mt-1">5 filetti di pollo con panatura speziata Southern.</p>
-            </div>
-            <button
-              onclick="openAllergenModal('FILETTI DI POLLO SOUTHERN 5PZ', 'Filetti di pollo Southern style speziati 5pz.', '€7.00', ['1', '3', '7'])"
-              class="text-left text-xs font-bold text-zinc-400 hover:text-pop-yellow">Allergeni: [1/3/7] &rarr;</button>
-          </div>
-
-          <div class="bg-pub-card scroll-reveal p-5 rounded-2xl border border-pub-border flex flex-col justify-between space-y-3">
-            <div>
-              <div class="flex justify-between items-start gap-2">
-                <h4 class="font-display text-xl text-white">NUGGETS CORNFLAKES (8 PZ.)</h4>
-                <span class="font-display text-xl text-pop-yellow">€7.00</span>
-              </div>
-              <p class="text-zinc-400 text-xs mt-1">8 chicken nuggets con panatura extra crunchy.</p>
-            </div>
-            <button
-              onclick="openAllergenModal('CHICKEN NUGGETS CON CORNFLAKES 8PZ', 'Chicken nuggets panati nei cornflakes 8pz.', '€7.00', ['1', '3', '7'])"
-              class="text-left text-xs font-bold text-zinc-400 hover:text-pop-yellow">Allergeni: [1/3/7] &rarr;</button>
-          </div>
-
-          <div class="bg-pub-card scroll-reveal p-5 rounded-2xl border border-pub-border flex flex-col justify-between space-y-3">
-            <div>
-              <div class="flex justify-between items-start gap-2">
-                <h4 class="font-display text-xl text-white">BEYOND TENDER VEGETARIANI</h4>
-                <span class="font-display text-xl text-pop-yellow">€7.00</span>
-              </div>
-              <p class="text-zinc-400 text-xs mt-1">5 filetti 100% vegetali panati e dorati.</p>
-            </div>
-            <button
-              onclick="openAllergenModal('BEYOND CHICKEN TENDER 5PZ', 'Filetti vegetariani panati 5pz.', '€7.00', ['1', '7'])"
-              class="text-left text-xs font-bold text-zinc-400 hover:text-pop-yellow">Allergeni: [1/7] &rarr;</button>
-          </div>
-
-          <div class="bg-pub-card scroll-reveal p-5 rounded-2xl border border-pub-border flex flex-col justify-between space-y-3">
-            <div>
-              <div class="flex justify-between items-start gap-2">
-                <h4 class="font-display text-xl text-white">POLPETTE MAC & CHEESE (8 PZ.)</h4>
-                <span class="font-display text-xl text-pop-yellow">€6.00</span>
-              </div>
-              <p class="text-zinc-400 text-xs mt-1">8 polpette fritte di maccheroni e formaggio.</p>
-            </div>
-            <button
-              onclick="openAllergenModal('POLPETTE MAC & CHEESE 8PZ', 'Polpette di maccheroni e formaggio fritte 8pz.', '€6.00', ['1', '3', '7'])"
-              class="text-left text-xs font-bold text-zinc-400 hover:text-pop-yellow">Allergeni: [1/3/7] &rarr;</button>
-          </div>
-
-          <div
-            class="bg-pub-card scroll-reveal p-5 rounded-2xl border border-pub-border flex flex-col justify-between space-y-3 border-amber-500/30">
-            <div>
-              <div class="flex justify-between items-start gap-2">
-                <h4 class="font-display text-xl text-white">PATATE DOUBLE B</h4>
-                <span class="font-display text-xl text-pop-yellow">€6.00</span>
-              </div>
-              <p class="text-zinc-400 text-xs mt-1">Con gorgonzola fondente e bacon croccante.</p>
-            </div>
-            <button
-              onclick="openAllergenModal('PATATE FRITTE DOUBLE B', 'Patate con gorgonzola fondente e crumble di bacon croccante.', '€6.00', ['1', '3', '7'])"
-              class="text-left text-xs font-bold text-zinc-400 hover:text-pop-yellow">Allergeni: [1/3/7] &rarr;</button>
-          </div>
-
-          <div
-            class="bg-pub-card scroll-reveal p-5 rounded-2xl border border-pub-border flex flex-col justify-between space-y-3 border-pop-yellow/40">
-            <div>
-              <div class="flex justify-between items-start gap-2">
-                <h4 class="font-display text-xl text-white">PATATE GAVATRONICHE</h4>
-                <span class="font-display text-xl text-pop-yellow">€7.00</span>
-              </div>
-              <p class="text-zinc-400 text-xs mt-1">Con crema cheddar, pulled pork e pickled onions.</p>
-            </div>
-            <button
-              onclick="openAllergenModal('PATATE FRITTE GAVATRONICHE', 'Patate con crema cheddar, pulled pork e pickled onions.', '€7.00', ['1', '3', '7'])"
-              class="text-left text-xs font-bold text-zinc-400 hover:text-pop-yellow">Allergeni: [1/3/7] &rarr;</button>
-          </div>
-
-        </div>
-
-        <!-- ------------------------------------------------------------------ -->
-        <!-- PANEL 5: PICCOLA CUCINA & INSALATONE -->
-        <!-- ------------------------------------------------------------------ -->
-        <div id="foodPanel-cucina" class="food-panel hidden grid grid-cols-1 md:grid-cols-2 gap-6">
-
-          <!-- TARTARE DI MANZO -->
-          <div class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border space-y-3 flex flex-col justify-between">
-            <div>
-              <div class="flex items-start justify-between gap-3">
-                <h3 class="font-display text-2xl text-white tracking-wide uppercase">
-                  TARTARE DI MANZO 180GR
-                </h3>
-                <span class="font-display text-2xl text-pop-yellow">€15.00</span>
-              </div>
-              <p class="text-zinc-400 text-sm leading-relaxed mt-2">
-                Tartare di manzo fresco 180gr battuta al coltello, stracciatella di burrata pugliese, senape al miele,
-                pomodoro confit, crostini di pane aromatizzati all'origano.
-              </p>
-            </div>
-            <div class="pt-3 border-t border-pub-border/70 flex justify-between items-center text-xs">
-              <button
-                onclick="openAllergenModal('TARTARE DI MANZO 180GR', 'Tartare di manzo 180g, burrata, senape al miele, pomodoro confit, crostini origano.', '€15.00', ['1', '3', '7', '9'])"
-                class="text-zinc-400 hover:text-pop-yellow font-bold uppercase tracking-wider">
-                Scheda & Allergeni &rarr;
-              </button>
-              <span class="sticker-badge bg-pop-yellow text-black text-[10px] font-black px-2 py-0.5 rounded">PICCOLA
-                CUCINA</span>
-            </div>
-          </div>
-
-          <!-- TAGLIATA DI MANZO U.S.A. -->
-          <div class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border space-y-3 flex flex-col justify-between">
-            <div>
-              <div class="flex items-start justify-between gap-3">
-                <h3 class="font-display text-2xl text-white tracking-wide uppercase">
-                  TAGLIATA DI MANZO U.S.A. 300GR
-                </h3>
-                <span class="font-display text-2xl text-pop-yellow">€18.00</span>
-              </div>
-              <p class="text-zinc-400 text-sm leading-relaxed mt-2">
-                Circa 300gr di carne di manzo U.S.A. cotta alla griglia, servita con salsa chimichurri aromatica e
-                patate novelle al forno dorate.
-              </p>
-            </div>
-            <div class="pt-3 border-t border-pub-border/70 flex justify-between items-center text-xs">
-              <button
-                onclick="openAllergenModal('TAGLIATA DI MANZO U.S.A. 300GR', 'Tagliata di manzo U.S.A. 300g circa, salsa chimichurri, patate novelle al forno.', '€18.00', [])"
-                class="text-zinc-400 hover:text-pop-yellow font-bold uppercase tracking-wider">
-                Scheda & Allergeni &rarr;
-              </button>
-              <span class="sticker-badge bg-pop-orange text-white text-[10px] font-black px-2 py-0.5 rounded">300G
-                BEEF</span>
-            </div>
-          </div>
-
-          <!-- CAESAR SALAD -->
-          <div class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border space-y-3 flex flex-col justify-between">
-            <div>
-              <div class="flex items-start justify-between gap-3">
-                <h3 class="font-display text-2xl text-white tracking-wide uppercase">
-                  CAESAR SALAD
-                </h3>
-                <span class="font-display text-2xl text-pop-yellow">€11.00</span>
-              </div>
-              <p class="text-zinc-400 text-sm leading-relaxed mt-2">
-                Misticanza fresca, petto di pollo dorato e croccante, crostini di pane casereccio, scaglie di Parmigiano
-                Reggiano DOP, salsa Caesar.
-              </p>
-            </div>
-            <div class="pt-3 border-t border-pub-border/70 flex justify-between items-center text-xs">
-              <button
-                onclick="openAllergenModal('CAESAR SALAD', 'Misticanza, petto di pollo fritto, crostini, Parmigiano, salsa Caesar.', '€11.00', ['1', '3', '7', '11'])"
-                class="text-zinc-400 hover:text-pop-yellow font-bold uppercase tracking-wider">
-                Scheda & Allergeni &rarr;
-              </button>
-              <span class="text-zinc-500 font-mono">Insalatona</span>
-            </div>
-          </div>
-
-          <!-- SMOKY SALAD -->
-          <div class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border space-y-3 flex flex-col justify-between">
-            <div>
-              <div class="flex items-start justify-between gap-3">
-                <h3 class="font-display text-2xl text-white tracking-wide uppercase">
-                  SMOKY SALAD
-                </h3>
-                <span class="font-display text-2xl text-pop-yellow">€12.00</span>
-              </div>
-              <p class="text-zinc-400 text-sm leading-relaxed mt-2">
-                Misticanza, salmone affumicato, mozzarella di bufala campana DOP, cappuccio viola julienne, pomodoro
-                confit.
-              </p>
-            </div>
-            <div class="pt-3 border-t border-pub-border/70 flex justify-between items-center text-xs">
-              <button
-                onclick="openAllergenModal('SMOKY SALAD', 'Misticanza, salmone affumicato, bufala campana DOP, cappuccio viola, pomodoro confit.', '€12.00', ['4', '7'])"
-                class="text-zinc-400 hover:text-pop-yellow font-bold uppercase tracking-wider">
-                Scheda & Allergeni &rarr;
-              </button>
-              <span class="text-zinc-500 font-mono">Salmone & Bufala</span>
-            </div>
-          </div>
-
-          <!-- GREEK CHICKEN SALAD -->
-          <div
-            class="md:col-span-2 bg-pub-card p-6 rounded-2xl border border-pub-border space-y-3 flex flex-col justify-between">
-            <div>
-              <div class="flex items-start justify-between gap-3">
-                <h3 class="font-display text-2xl text-white tracking-wide uppercase">
-                  GREEK CHICKEN SALAD
-                </h3>
-                <span class="font-display text-2xl text-pop-yellow">€12.00</span>
-              </div>
-              <p class="text-zinc-400 text-sm leading-relaxed mt-2">
-                Misticanza fresca, pollo cotto a bassa temperatura (CBT), burrata fresca pugliese, carote julienne,
-                olive taggiasche saporite, salsa tzatziki greca.
-              </p>
-            </div>
-            <div class="pt-3 border-t border-pub-border/70 flex justify-between items-center text-xs">
-              <button
-                onclick="openAllergenModal('GREEK CHICKEN SALAD', 'Misticanza, pollo CBT, burrata, carote, olive taggiasche, salsa tzatziki.', '€12.00', ['7'])"
-                class="text-zinc-400 hover:text-pop-yellow font-bold uppercase tracking-wider">
-                Scheda & Allergeni &rarr;
-              </button>
-              <span class="sticker-badge bg-pop-lime text-black text-[10px] font-black px-2 py-0.5 rounded">BURRATA &
-                POLLO CBT</span>
-            </div>
-          </div>
-
-        </div>
-
-        <!-- ------------------------------------------------------------------ -->
-        <!-- PANEL 6: DOLCI & EXTRA SALSE -->
-        <!-- ------------------------------------------------------------------ -->
-        <div id="foodPanel-dolci" class="food-panel hidden grid grid-cols-1 md:grid-cols-2 gap-6">
-
-          <!-- TIRAMISÙ -->
-          <div class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border space-y-3">
-            <div class="flex items-start justify-between gap-3">
-              <h3 class="font-display text-2xl text-white tracking-wide uppercase">
-                TIRAMISÙ* ARTIGIANALE
-              </h3>
-              <span class="font-display text-2xl text-pop-yellow">€5.00</span>
-            </div>
-            <p class="text-zinc-400 text-sm leading-relaxed">
-              Tiramisù veneto preparato secondo la ricetta della tradizione con savoiardi artigianali, caffè espresso,
-              crema mascarpone e cacao amaro.
-            </p>
-            <div class="pt-2 border-t border-pub-border/70 flex justify-between items-center text-xs">
-              <button
-                onclick="openAllergenModal('TIRAMISÙ* ARTIGIANALE', 'Savoiardi, caffè espresso, crema di mascarpone, cacao. Uova pastorizzate.', '€5.00', ['1', '3', '7'])"
-                class="text-zinc-400 hover:text-pop-yellow font-bold uppercase tracking-wider">
-                Scheda & Allergeni &rarr;
-              </button>
-              <span class="text-zinc-500 font-mono">Uova Pastorizzate</span>
-            </div>
-          </div>
-
-          <!-- CHEESECAKE MANGO -->
-          <div class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border space-y-3">
-            <div class="flex items-start justify-between gap-3">
-              <h3 class="font-display text-2xl text-white tracking-wide uppercase">
-                CHEESECAKE AL MANGO
-              </h3>
-              <span class="font-display text-2xl text-pop-yellow">€6.00</span>
-            </div>
-            <p class="text-zinc-400 text-sm leading-relaxed">
-              Base di biscotti al burro croccante, crema di formaggio fresco e copertura vellutata di salsa al mango
-              tropicale.
-            </p>
-            <div class="pt-2 border-t border-pub-border/70 flex justify-between items-center text-xs">
-              <button
-                onclick="openAllergenModal('CHEESECAKE AL MANGO', 'Base biscotto, formaggio fresco, coulis al mango. Uova pastorizzate.', '€6.00', ['1', '3', '7'])"
-                class="text-zinc-400 hover:text-pop-yellow font-bold uppercase tracking-wider">
-                Scheda & Allergeni &rarr;
-              </button>
-              <span
-                class="sticker-badge bg-pop-yellow text-black text-[10px] font-black px-2 py-0.5 rounded">MANGO</span>
-            </div>
-          </div>
-
-          <!-- PANNA COTTA -->
-          <div class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border space-y-3">
-            <div class="flex items-start justify-between gap-3">
-              <h3 class="font-display text-2xl text-white tracking-wide uppercase">
-                PANNA COTTA CON FRAGOLE FRESCHE
-              </h3>
-              <span class="font-display text-2xl text-pop-yellow">€5.00</span>
-            </div>
-            <p class="text-zinc-400 text-sm leading-relaxed">
-              Panna cotta artigianale servita con salsa delicata e fragole fresche di stagione a pezzi.
-            </p>
-            <div class="pt-2 border-t border-pub-border/70 flex justify-between items-center text-xs">
-              <button
-                onclick="openAllergenModal('PANNA COTTA CON FRAGOLE', 'Panna cotta artigianale con salsa e fragole fresche.', '€5.00', ['4', '7'])"
-                class="text-zinc-400 hover:text-pop-yellow font-bold uppercase tracking-wider">
-                Scheda & Allergeni &rarr;
-              </button>
-              <span class="text-zinc-500 font-mono">Fragole Fresche</span>
-            </div>
-          </div>
-
-          <!-- SORBETTO PASSION FRUIT -->
-          <div class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border space-y-3">
-            <div class="flex items-start justify-between gap-3">
-              <h3 class="font-display text-2xl text-white tracking-wide uppercase">
-                SORBETTO AL PASSION FRUIT
-              </h3>
-              <span class="font-display text-2xl text-pop-yellow">€7.00</span>
-            </div>
-            <p class="text-zinc-400 text-sm leading-relaxed">
-              Sorbetto dissetante al frutto della passione, terra di cioccolato bianco e frutta fresca di stagione.
-            </p>
-            <div class="pt-2 border-t border-pub-border/70 flex justify-between items-center text-xs">
-              <button
-                onclick="openAllergenModal('SORBETTO AL PASSION FRUIT', 'Sorbetto passion fruit, terra di cioccolato bianco, frutta fresca.', '€7.00', ['7', '13'])"
-                class="text-zinc-400 hover:text-pop-yellow font-bold uppercase tracking-wider">
-                Scheda & Allergeni &rarr;
-              </button>
-              <span class="sticker-badge bg-pop-pink text-white text-[10px] font-black px-2 py-0.5 rounded">PASSION
-                FRUIT</span>
-            </div>
-          </div>
-
-          <!-- 13 SALSE EXTRA -->
-          <div class="md:col-span-2 bg-[#181c27] p-6 rounded-3xl border border-pub-border space-y-4">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <h3 class="font-display text-2xl text-white tracking-wide uppercase">
-                LE NOSTRE 13 SALSE ARTIGIANALI DA BANCO
-              </h3>
-              <span class="text-xs font-bold text-pop-yellow uppercase">Extra salse per burger e patate</span>
-            </div>
-            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3 text-xs">
-              <div class="p-2.5 rounded-xl bg-black/40 border border-white/5">
-                <span class="font-bold text-white block">Ketchup Heinz</span>
-                <span class="text-pop-yellow font-mono">€0.50 [2]</span>
-              </div>
-              <div class="p-2.5 rounded-xl bg-black/40 border border-white/5">
-                <span class="font-bold text-white block">Maionese</span>
-                <span class="text-pop-yellow font-mono">€0.50 [3]</span>
-              </div>
-              <div class="p-2.5 rounded-xl bg-black/40 border border-white/5">
-                <span class="font-bold text-white block">Salsa Rosa</span>
-                <span class="text-pop-yellow font-mono">€0.50 [3/9]</span>
-              </div>
-              <div class="p-2.5 rounded-xl bg-black/40 border border-white/5">
-                <span class="font-bold text-white block">Salsa Tartara</span>
-                <span class="text-pop-yellow font-mono">€0.50 [3/7/8/9]</span>
-              </div>
-              <div class="p-2.5 rounded-xl bg-black/40 border border-white/5">
-                <span class="font-bold text-white block">Senape di Digione</span>
-                <span class="text-pop-yellow font-mono">€1.00 [9]</span>
-              </div>
-              <div class="p-2.5 rounded-xl bg-black/40 border border-white/5">
-                <span class="font-bold text-white block">Mayo all'Aglio</span>
-                <span class="text-pop-yellow font-mono">€1.00 [3]</span>
-              </div>
-              <div class="p-2.5 rounded-xl bg-black/40 border border-white/5">
-                <span class="font-bold text-white block">Salsa Agrodolce</span>
-                <span class="text-pop-yellow font-mono">€1.00</span>
-              </div>
-              <div class="p-2.5 rounded-xl bg-black/40 border border-white/5">
-                <span class="font-bold text-white block">BBQ Cannery Row</span>
-                <span class="text-pop-yellow font-mono">€1.00</span>
-              </div>
-              <div class="p-2.5 rounded-xl bg-black/40 border border-white/5">
-                <span class="font-bold text-white block">Mayo Spicy</span>
-                <span class="text-pop-yellow font-mono">€1.00 [2/3]</span>
-              </div>
-              <div class="p-2.5 rounded-xl bg-black/40 border border-white/5">
-                <span class="font-bold text-white block">1000 Island Cannery</span>
-                <span class="text-pop-yellow font-mono">€1.50</span>
-              </div>
-              <div class="p-2.5 rounded-xl bg-black/40 border border-white/5">
-                <span class="font-bold text-white block">Guacamole</span>
-                <span class="text-pop-yellow font-mono">€1.50</span>
-              </div>
-              <div class="p-2.5 rounded-xl bg-black/40 border border-white/5">
-                <span class="font-bold text-white block">Sriracha Hot</span>
-                <span class="text-pop-yellow font-mono">€1.50 [2]</span>
-              </div>
-              <div
-                class="col-span-2 sm:col-span-3 md:col-span-4 p-2.5 rounded-xl bg-black/40 border border-white/5 flex justify-between items-center">
-                <span class="font-bold text-white">Salsa Cheddar Cannery Row</span>
-                <span class="text-pop-yellow font-mono font-bold">€1.50 [7]</span>
-              </div>
-            </div>
-          </div>
-
-        </div>
-
-        <!-- ------------------------------------------------------------------ -->
-        <!-- PANEL 7: APERITIVI, BIBITE, VINI & BAR -->
-        <!-- ------------------------------------------------------------------ -->
-        <div id="foodPanel-bar" class="food-panel hidden grid grid-cols-1 md:grid-cols-2 gap-6">
-
-          <!-- APERITIVI -->
-          <div class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border space-y-4">
-            <h3 class="font-display text-2xl text-white uppercase tracking-wider pb-2 border-b border-pub-border">
-              Aperitivi
-            </h3>
-            <ul class="space-y-2.5 text-sm">
-              <li class="flex justify-between items-center text-zinc-300">
-                <span>Spritz Bianco</span>
-                <strong class="text-pop-yellow font-mono">€2.00</strong>
-              </li>
-              <li class="flex justify-between items-center text-zinc-300">
-                <span>Spritz (Aperol / Campari / Cynar / Select)</span>
-                <strong class="text-pop-yellow font-mono">€3.50</strong>
-              </li>
-              <li class="flex justify-between items-center text-zinc-300">
-                <span>Hugo</span>
-                <strong class="text-pop-yellow font-mono">€3.50</strong>
-              </li>
-              <li class="flex justify-between items-center text-zinc-300">
-                <span>Gingerino</span>
-                <strong class="text-pop-yellow font-mono">€3.50</strong>
-              </li>
-              <li class="flex justify-between items-center text-zinc-300">
-                <span>Analcolico alla Frutta</span>
-                <strong class="text-pop-yellow font-mono">€5.00</strong>
-              </li>
-              <li class="flex justify-between items-center text-zinc-300">
-                <span>Americano</span>
-                <strong class="text-pop-yellow font-mono">€6.00</strong>
-              </li>
-              <li class="flex justify-between items-center text-zinc-300">
-                <span>Negroni</span>
-                <strong class="text-pop-yellow font-mono">€7.00</strong>
-              </li>
-            </ul>
-          </div>
-
-          <!-- BIBITE -->
-          <div class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border space-y-4">
-            <h3 class="font-display text-2xl text-white uppercase tracking-wider pb-2 border-b border-pub-border">
-              Bibite & Soft Drink
-            </h3>
-            <ul class="space-y-2.5 text-sm">
-              <li class="flex justify-between items-center text-zinc-300">
-                <span>Acqua Naturale / Frizzante Microfiltrata 75cl</span>
-                <strong class="text-pop-yellow font-mono">€1.50</strong>
-              </li>
-              <li class="flex justify-between items-center text-zinc-300">
-                <span>Coca Cola / Fanta / Coca Zero 33cl</span>
-                <strong class="text-pop-yellow font-mono">€3.50</strong>
-              </li>
-              <li class="flex justify-between items-center text-zinc-300">
-                <span>Thè Limone / Pesca Lipton 33cl</span>
-                <strong class="text-pop-yellow font-mono">€3.50</strong>
-              </li>
-              <li class="flex justify-between items-center text-zinc-300">
-                <span>Chinotto 27.5cl</span>
-                <strong class="text-pop-yellow font-mono">€3.50</strong>
-              </li>
-              <li class="flex justify-between items-center text-zinc-300">
-                <span>Cedrata Tassoni 20cl</span>
-                <strong class="text-pop-yellow font-mono">€3.00</strong>
-              </li>
-              <li class="flex justify-between items-center text-zinc-300">
-                <span>Limonata / Ginger Beer / Tonica 20cl</span>
-                <strong class="text-pop-yellow font-mono">€3.00</strong>
-              </li>
-            </ul>
-          </div>
-
-          <!-- VINI IN MESCITA -->
-          <div class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border space-y-4">
-            <div class="flex justify-between items-center pb-2 border-b border-pub-border">
-              <h3 class="font-display text-2xl text-white uppercase tracking-wider">
-                Vini in Mescita
-              </h3>
-              <span class="text-xs text-zinc-400">Calice / 1/2L / 1L</span>
-            </div>
-            <ul class="space-y-3 text-sm">
-              <li class="flex justify-between items-center text-zinc-300">
-                <span>Bianco Frizzante</span>
-                <span class="font-mono text-pop-yellow">€2.00 / €4.00 / €7.00</span>
-              </li>
-              <li class="flex justify-between items-center text-zinc-300">
-                <span>Bianco Fermo</span>
-                <span class="font-mono text-pop-yellow">€2.00 / €4.00 / €7.00</span>
-              </li>
-              <li class="flex justify-between items-center text-zinc-300">
-                <span>Rosso</span>
-                <span class="font-mono text-pop-yellow">€2.00 / €4.00 / €7.00</span>
-              </li>
-            </ul>
-          </div>
-
-          <!-- CAFFETTERIA -->
-          <div class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border space-y-4">
-            <h3 class="font-display text-2xl text-white uppercase tracking-wider pb-2 border-b border-pub-border">
-              Caffetteria
-            </h3>
-            <ul class="space-y-2.5 text-sm">
-              <li class="flex justify-between items-center text-zinc-300">
-                <span>Caffè / Deca / Orzo / Vari ed Eventuali</span>
-                <strong class="text-pop-yellow font-mono">€1.50</strong>
-              </li>
-              <li class="flex justify-between items-center text-zinc-300">
-                <span>Caffè Corretto</span>
-                <strong class="text-pop-yellow font-mono">€1.70</strong>
-              </li>
-              <li class="flex justify-between items-center text-zinc-300">
-                <span>Caffè Americano</span>
-                <strong class="text-pop-yellow font-mono">€2.00</strong>
-              </li>
-              <li class="flex justify-between items-center text-zinc-300">
-                <span>Cappuccino</span>
-                <strong class="text-pop-yellow font-mono">€2.50</strong>
-              </li>
-              <li class="flex justify-between items-center text-zinc-300">
-                <span>Caffè Doppio</span>
-                <strong class="text-pop-yellow font-mono">€3.00</strong>
-              </li>
-              <li class="flex justify-between items-center text-zinc-300">
-                <span>Thè Caldo</span>
-                <strong class="text-pop-yellow font-mono">€3.00</strong>
-              </li>
-            </ul>
-          </div>
-
-        </div>
-
       </div>
+
     </section>
-    <!-- SECTION: IL BIRRIFICIO & FILOSOFIA -->
-    <section id="filosofia" class="py-20 bg-[#0e1017] border-y border-pub-border relative overflow-hidden">
-      <div class="absolute -bottom-10 -right-10 w-96 h-96 bg-pop-pink/10 blur-[130px] rounded-full pointer-events-none">
-      </div>
 
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+    <!-- =======================================================================
+         GALLERIA EDITORIALE — IL PUB & L'ATMOSFERA (IMMAGINI REALI DEL LOCALE)
+         ======================================================================= -->
+    <section id="locale" class="bg-ink border-b border-hairline py-16 sm:py-24 scroll-mt-16">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
 
-          <!-- Visual stickers composition -->
-          <div class="lg:col-span-5 order-2 lg:order-1 scroll-reveal-left">
-            <div class="relative bg-pub-card border border-pub-border rounded-3xl p-8 shadow-2xl">
-
-              <div class="space-y-6">
-                <div class="flex items-center gap-4">
-                  <div class="sticker-badge bg-pop-yellow text-black font-display text-3xl px-4 py-2 rounded-xl">
-                    2018
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-white uppercase text-sm">L'Inizio di D.B.Brew</h4>
-                    <p class="text-xs text-zinc-400">Primi tini e prime ricette a Zero Branco</p>
-                  </div>
-                </div>
-
-                <div class="flex items-center gap-4">
-                  <div class="sticker-badge bg-pop-cyan text-black font-display text-3xl px-4 py-2 rounded-xl">
-                    POPART
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-white uppercase text-sm">Identità Visiva Irriverente</h4>
-                    <p class="text-xs text-zinc-400">Animali cartoon, colori fluo e grafiche funky</p>
-                  </div>
-                </div>
-
-                <div class="flex items-center gap-4">
-                  <div class="sticker-badge bg-pop-lime text-black font-display text-3xl px-4 py-2 rounded-xl">
-                    100%
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-white uppercase text-sm">Artigianale e Indipendente</h4>
-                    <p class="text-xs text-zinc-400">Zero filtrazione, zero pastorizzazione chimica</p>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Decorative quotation -->
-              <div class="mt-8 pt-6 border-t border-pub-border text-center">
-                <p class="font-display text-xl text-zinc-300 uppercase tracking-wider">
-                  "Non facciamo birra per tutti. La facciamo per chi ama il vero gusto."
-                </p>
-              </div>
-
-            </div>
-          </div>
-
-          <!-- Story details -->
-          <div class="lg:col-span-7 space-y-6 order-1 lg:order-2 scroll-reveal-right">
-            <div
-              class="inline-flex items-center gap-2 sticker-badge bg-pop-yellow text-black text-xs font-black uppercase px-3 py-1 rounded-lg">
-              Filosofia & Origine
-            </div>
-
-            <h2 class="font-display text-4xl sm:text-5xl md:text-6xl text-white tracking-wide uppercase leading-none">
-              DIETRO LE SPINE: IL PROGETTO D.B.BREW
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end pb-10 border-b border-hairline">
+          <div class="lg:col-span-7 reveal-trigger">
+            <p class="text-xs font-bold tracking-[0.18em] uppercase text-accent mb-2">ATMOSFERA &amp; LOCALE</p>
+            <h2 class="font-display text-3xl sm:text-5xl tracking-tight text-paper uppercase">
+              <span class="reveal-mask"><span class="reveal-line">IL PUB DOUBLE B.</span></span>
             </h2>
-
-            <p class="text-zinc-300 text-base leading-relaxed">
-              Double B Burgers è nato con un'idea chiara: abbattere il cliché del classico pub con birre anonime e cibo
-              preconfezionato. Qui ogni pinta ha un nome, una storia e un'illustrazione pop-art creata ad hoc per
-              esprimere la sua anima gustativa.
-            </p>
-
-            <p class="text-zinc-400 text-sm sm:text-base leading-relaxed">
-              Dalle basse fermentazioni croccanti della <em>B-Pils Deluxe</em> fino alle cariche luppolate estreme della
-              <em>Downtown 'Rilla</em> e della <em>Falling Walrus</em>, curiamo ogni cotta con precisione maniacale. Il
-              cibo non è un semplice contorno, ma il compagno perfetto studiato per esaltare i profumi del malto e del
-              luppolo.
-            </p>
-
-            <div class="pt-4 flex flex-wrap gap-3">
-              <span
-                class="bg-black/40 border border-white/10 px-3 py-1.5 rounded-lg text-xs font-semibold text-zinc-300">
-                Impianto di spillatura a vista & Pompe Inglesi
-              </span>
-              <span
-                class="bg-black/40 border border-white/10 px-3 py-1.5 rounded-lg text-xs font-semibold text-zinc-300">
-                Bicchieri specifici e sgrassati a freddo
-              </span>
-              <span
-                class="bg-black/40 border border-white/10 px-3 py-1.5 rounded-lg text-xs font-semibold text-zinc-300">
-                Pranzo fisso operai & professionisti Lun-Ven
-              </span>
-            </div>
-
           </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION: IL PUB, FOOD & GALLERY -->
-    <section id="locale" class="py-20 bg-[#090b0e] border-b border-pub-border relative overflow-hidden">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-        <div class="text-center max-w-2xl mx-auto space-y-3 mb-12 scroll-reveal">
-          <div
-            class="inline-flex items-center gap-2 sticker-badge bg-pop-pink text-white text-xs font-black uppercase px-3 py-1 rounded-lg">
-            Atmosfera & Locale
+          <div class="lg:col-span-5">
+            <p class="text-sm text-muted leading-relaxed">
+              Tavoli in legno massello, pareti con grafiche d'autore e fumetti, bancone con spillatrici a vista e musica selezionata. Il punto di ritrovo ideale a Zero Branco.
+            </p>
           </div>
-          <h2 class="font-display text-4xl sm:text-5xl md:text-6xl text-white tracking-wide uppercase leading-none">
-            IL PUB & LA SALA DOUBLE B.
-          </h2>
-          <p class="text-zinc-400 text-sm sm:text-base">
-            Tavoli in legno massello, pareti con grafiche d'autore e fumetti, bancone con spillatrici d'impatto e musica
-            selezionata. Il punto di ritrovo ideale per una pinta al banco o una cena tra amici a Zero Branco.
-          </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div data-delay="0" class="relative group rounded-2xl overflow-hidden border-2 border-black bg-pub-card shadow-pop scroll-reveal">
-            <img src="assets/interior.jpg" alt="Sala interna pub Double B"
-              class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500" />
-            <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black via-black/80 to-transparent p-4">
-              <span
-                class="sticker-badge bg-pop-yellow text-black text-[10px] font-black uppercase px-2 py-0.5 rounded inline-block mb-1">IL
-                BANCONE</span>
-              <h4 class="font-display text-xl text-white tracking-wide">La Sala & I Tavoli in Legno</h4>
-              <p class="text-xs text-zinc-300">Spazio accogliente con vista impianto spine.</p>
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+          <figure class="gallery-card stagger-item border border-hairline bg-surface">
+            <div class="aspect-[4/3] overflow-hidden bg-taproom border-b border-hairline">
+              <img src="assets/interior.jpg" alt="Sala interna pub Double B. Burgers Zero Branco" loading="lazy"
+                class="editorial-thumb w-full h-full object-cover" />
             </div>
-          </div>
+            <figcaption class="p-5">
+              <p class="text-[11px] font-bold uppercase tracking-widest text-accent">IL BANCONE</p>
+              <h3 class="mt-1 font-display text-lg text-paper uppercase tracking-tight">La Sala &amp; I Tavoli in Legno</h3>
+              <p class="mt-1 text-xs sm:text-sm text-muted">Spazio accogliente con vista diretta sull'impianto spine.</p>
+            </figcaption>
+          </figure>
 
-          <div data-delay="150" class="relative group rounded-2xl overflow-hidden border-2 border-black bg-pub-card shadow-pop scroll-reveal">
-            <img src="assets/craft_beers.jpg" alt="Spillatura birre artigianali D.B. Brew"
-              class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500" />
-            <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black via-black/80 to-transparent p-4">
-              <span
-                class="sticker-badge bg-pop-cyan text-black text-[10px] font-black uppercase px-2 py-0.5 rounded inline-block mb-1">D.B.
-                BREW</span>
-              <h4 class="font-display text-xl text-white tracking-wide">Spillatura Artigianale</h4>
-              <p class="text-xs text-zinc-300">Bicchieri sgrassati a freddo e testa di schiuma perfetta.</p>
+          <figure class="gallery-card stagger-item border border-hairline bg-surface" style="transition-delay: 80ms;">
+            <div class="aspect-[4/3] overflow-hidden bg-taproom border-b border-hairline">
+              <img src="assets/craft_beers.jpg" alt="Spillatura birre artigianali D.B.Brew" loading="lazy"
+                class="editorial-thumb w-full h-full object-cover" />
             </div>
-          </div>
+            <figcaption class="p-5">
+              <p class="text-[11px] font-bold uppercase tracking-widest text-accent">D.B.BREW</p>
+              <h3 class="mt-1 font-display text-lg text-paper uppercase tracking-tight">Spillatura Artigianale</h3>
+              <p class="mt-1 text-xs sm:text-sm text-muted">Bicchieri specifici sgrassati a freddo e testa di schiuma perfetta.</p>
+            </figcaption>
+          </figure>
 
-          <div data-delay="300" class="relative group rounded-2xl overflow-hidden border-2 border-black bg-pub-card shadow-pop scroll-reveal">
-            <img src="assets/comic_art.jpg" alt="Grafiche pop art e fumetti Double B"
-              class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500" />
-            <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black via-black/80 to-transparent p-4">
-              <span
-                class="sticker-badge bg-pop-lime text-black text-[10px] font-black uppercase px-2 py-0.5 rounded inline-block mb-1">POPART
-                & COMICS</span>
-              <h4 class="font-display text-xl text-white tracking-wide">Grafiche & Fumetti d'Autore</h4>
-              <p class="text-xs text-zinc-300">Identita visiva pop e irriverente dal 2018.</p>
+          <figure class="gallery-card stagger-item border border-hairline bg-surface" style="transition-delay: 160ms;">
+            <div class="aspect-[4/3] overflow-hidden bg-taproom border-b border-hairline">
+              <img src="assets/comic_art.jpg" alt="Grafiche pop art e fumetti Double B." loading="lazy"
+                class="editorial-thumb w-full h-full object-cover" />
             </div>
-          </div>
+            <figcaption class="p-5">
+              <p class="text-[11px] font-bold uppercase tracking-widest text-crimson">POP ART &amp; COMICS</p>
+              <h3 class="mt-1 font-display text-lg text-paper uppercase tracking-tight">Grafiche &amp; Fumetti d'Autore</h3>
+              <p class="mt-1 text-xs sm:text-sm text-muted">Identità visiva pop e irriverente dal 2018.</p>
+            </figcaption>
+          </figure>
         </div>
 
       </div>
     </section>
 
-    <!-- SECTION: ORARI, DOVE SIAMO & CONTATTI -->
-    <section id="info" class="py-20 relative">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- =======================================================================
+         SEZIONE 3 — ORARI, DOVE SIAMO & PRENOTAZIONI
+         ======================================================================= -->
+    <section id="orari-dove" class="bg-ink border-b border-hairline py-16 sm:py-24 scroll-mt-16">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-14 lg:gap-16 items-start">
 
-        <div class="text-center max-w-2xl mx-auto space-y-3 mb-12 scroll-reveal">
-          <div
-            class="inline-flex items-center gap-2 sticker-badge bg-pop-lime text-black text-xs font-black uppercase px-3 py-1 rounded-lg">
-            Vieni a Trovarci
-          </div>
-          <h2 class="font-display text-4xl sm:text-5xl md:text-6xl text-white tracking-wide uppercase leading-none">
-            ORARI, TAVOLI & CONTATTI
-          </h2>
-          <p class="text-zinc-400 text-sm sm:text-base">
-            Ci trovi a Zero Branco in <strong>Via Noalese, 99</strong>. Per gruppi numerosi nei weekend consigliamo
-            caldamente di prenotare in anticipo.
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-
-          <!-- Card 1: Orari & Cucina -->
-          <div class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border space-y-6">
-            <div class="flex items-center gap-3">
-              <div
-                class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                    d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-                </svg>
-              </div>
-              <h3 class="font-display text-2xl text-white uppercase tracking-wider">Orari di Apertura</h3>
+          <!-- Colonna sinistra: Orari esatti, Wi-Fi, Indirizzo & Mappa -->
+          <div class="lg:col-span-6 space-y-8">
+            <div class="reveal-trigger">
+              <p class="text-xs font-bold tracking-[0.18em] uppercase text-accent mb-2">03 / INFORMAZIONI</p>
+              <h2 class="font-display text-3xl sm:text-5xl tracking-tight text-paper uppercase">
+                <span class="reveal-mask"><span class="reveal-line">ORARI &amp; DOVE</span></span>
+              </h2>
             </div>
 
-            <ul class="space-y-3 text-sm">
-              <li class="flex justify-between py-1 border-b border-pub-border/50 text-zinc-300">
-                <span class="font-medium">Lunedì – Venerdì (Pranzo)</span>
-                <span class="font-mono text-pop-yellow">12:00 – 14:00</span>
-              </li>
-              <li class="flex justify-between py-1 border-b border-pub-border/50 text-zinc-300">
-                <span class="font-medium">Lunedì – Venerdì (Cena)</span>
-                <span class="font-mono text-pop-yellow">18:00 – 00:00</span>
-              </li>
-              <li class="flex justify-between py-1 border-b border-pub-border/50 text-zinc-300">
-                <span class="font-medium">Sabato (Solo Cena)</span>
-                <span class="font-mono text-pop-yellow">18:00 – 01:00</span>
-              </li>
-              <li class="flex justify-between py-1 text-zinc-300">
-                <span class="font-medium">Domenica</span>
-                <span class="text-zinc-500 font-semibold">Chiuso per Riposo</span>
-              </li>
-            </ul>
+            <!-- Tabella orari esatti -->
+            <div>
+              <table class="w-full text-sm sm:text-base border-collapse tnum">
+                <tbody class="divide-y divide-hairline border-t border-b border-hairline">
+                  <tr>
+                    <td class="py-4 text-paper font-semibold align-top">Lunedì – Venerdì</td>
+                    <td class="py-4 text-right text-muted">
+                      <div>Pranzo: <span class="text-paper">12:00 – 14:00</span> <span class="text-xs">(Menù fisso)</span></div>
+                      <div class="mt-1">Cena: <span class="text-paper">18:00 – 00:00</span></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="py-4 text-paper font-semibold">Sabato</td>
+                    <td class="py-4 text-right text-muted">Cena: <span class="text-paper">18:00 – 01:00</span></td>
+                  </tr>
+                  <tr>
+                    <td class="py-4 text-muted font-medium">Domenica</td>
+                    <td class="py-4 text-right text-muted">Chiuso per riposo</td>
+                  </tr>
+                </tbody>
+              </table>
 
-            <!-- Important kitchen closing warning -->
-            <div class="p-3.5 rounded-xl bg-amber-500/10 border border-amber-500/30 text-xs space-y-1">
-              <div class="font-bold text-amber-400 uppercase flex items-center gap-1.5">
-                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-                  <path fill-rule="evenodd"
-                    d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z"
-                    clip-rule="evenodd" />
-                </svg>
-                Nota Cucina
-              </div>
-              <p class="text-zinc-300 leading-normal">
-                La cucina chiude rigorosamente alle <strong>22:00</strong>. Dopo quest'ora il servizio prosegue con
-                birre alla spina D.B.Brew, toast rapidi e snack da banco.
+              <p class="mt-4 text-xs sm:text-sm text-muted leading-relaxed">
+                La cucina completa chiude alle <span class="text-paper font-semibold tnum">22:00</span>. Dopo tale orario rimane disponibile un menù ridotto accompagnato da tutte le birre alla spina D.B.Brew.
               </p>
             </div>
 
-            <!-- WiFi Box -->
-            <div class="p-3 rounded-xl bg-[#181c27] border border-pub-border flex items-center justify-between text-xs">
+            <!-- Indirizzo, Parcheggio, Wi-Fi & Contatti -->
+            <div class="pt-4 border-t border-hairline space-y-4 text-sm sm:text-base">
               <div>
-                <span class="text-zinc-400 block font-mono">Wi-Fi Locale: <strong>VODAFONE-GUEST</strong></span>
-                <span class="text-zinc-500 font-mono">Pass: DoubleB2025!</span>
+                <p class="text-paper font-bold">Via Noalese, 99 · 31059 Zero Branco (TV)</p>
+                <p class="text-xs sm:text-sm text-muted mt-0.5">Ampio parcheggio gratuito proprio di fronte al locale.</p>
               </div>
-              <button onclick="copyWifi()"
-                class="sticker-badge bg-pop-yellow text-black px-2.5 py-1 rounded text-[10px] font-black uppercase">
-                Copia Pass
-              </button>
-            </div>
-          </div>
 
-          <!-- Card 2: Dove Siamo & Mappa Reale -->
-          <div class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border space-y-6 flex flex-col justify-between">
-            <div class="space-y-4">
-              <div class="flex items-center gap-3">
-                <div
-                  class="w-10 h-10 rounded-xl bg-pop-cyan/10 border border-pop-cyan/30 flex items-center justify-center text-pop-cyan">
-                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                      d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                      d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                  </svg>
+              <!-- Wi-Fi Ospiti -->
+              <div class="p-4 bg-surface border border-hairline flex items-center justify-between gap-4 text-xs sm:text-sm">
+                <div class="tnum">
+                  <span class="text-muted">Wi-Fi: <strong class="text-paper">VODAFONE-GUEST</strong></span>
+                  <span class="mx-2 text-hairline">|</span>
+                  <span class="text-muted">Pass: <strong class="text-accent">DoubleB2025!</strong></span>
                 </div>
-                <h3 class="font-display text-2xl text-white uppercase tracking-wider">Posizione</h3>
+                <button type="button" onclick="copyWifi()"
+                  class="px-3 py-1.5 border border-field text-paper text-xs font-semibold hover:border-accent hover:text-accent transition-colors shrink-0 rounded-none">
+                  Copia
+                </button>
               </div>
 
-              <div class="text-sm text-zinc-300 space-y-1">
-                <p class="font-bold text-white text-base">Double B. Burgers & D.B.Brew</p>
-                <p>Via Noalese, 99</p>
-                <p>31059 Zero Branco (Treviso) - Italia</p>
-                <p class="text-xs text-zinc-400 pt-1">Ampio parcheggio gratuito a disposizione di fronte al locale.</p>
-              </div>
-
-              <!-- Responsive Google Maps Embed -->
-              <div
-                class="relative w-full h-48 sm:h-52 rounded-xl overflow-hidden border border-pub-border shadow-pop-sm">
-                <iframe title="Mappa Double B Burgers Zero Branco"
+              <!-- Mappa Google Maps integrata -->
+              <div class="w-full h-56 border border-hairline bg-white overflow-hidden">
+                <iframe
+                  title="Mappa Double B. Burgers Zero Branco"
                   src="https://maps.google.com/maps?q=Double+B.+Burgers+Via+Noalese+99+Zero+Branco&t=&z=15&ie=UTF8&iwloc=&output=embed"
-                  class="w-full h-full border-0" allowfullscreen="" loading="lazy"
+                  style="color-scheme: light;"
+                  class="w-full h-full border-0"
+                  allowfullscreen=""
+                  loading="lazy"
                   referrerpolicy="no-referrer-when-downgrade">
                 </iframe>
               </div>
-            </div>
 
-            <a href="https://maps.google.com/?q=Double+B.+Burgers+Via+Noalese+99+Zero+Branco" target="_blank"
-              rel="noopener noreferrer"
-              class="w-full sticker-badge bg-pub-card hover:bg-zinc-800 text-white text-center py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2">
-              <span>Apri su Google Maps</span>
-              <svg class="w-4 h-4 text-pop-yellow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                  d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-              </svg>
-            </a>
-          </div>
-
-          <!-- Card 3: Prenotazioni Rapide e Social -->
-          <div class="bg-pub-card scroll-reveal p-6 rounded-2xl border border-pub-border space-y-6 flex flex-col justify-between">
-            <div class="space-y-4">
-              <div class="flex items-center gap-3">
-                <div
-                  class="w-10 h-10 rounded-xl bg-pop-lime/10 border border-pop-lime/30 flex items-center justify-center text-pop-lime">
-                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                      d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-                  </svg>
-                </div>
-                <h3 class="font-display text-2xl text-white uppercase tracking-wider">Contatti Diretti</h3>
-              </div>
-
-              <p class="text-zinc-400 text-sm">
-                Preferisci prenotare via WhatsApp o una chiamata rapida? Siamo sempre a disposizione durante gli orari
-                di servizio.
-              </p>
-
-              <div class="space-y-2.5">
-                <button onclick="openBookingModal()"
-                  class="w-full sticker-badge bg-pop-yellow text-black py-3 rounded-xl font-black text-sm uppercase tracking-wider hover:bg-yellow-300 transition-colors flex items-center justify-center gap-2">
-                  <span>Prenota un Tavolo</span>
-                </button>
-                <a href="tel:+393494721506"
-                  class="w-full sticker-badge bg-[#181b24] text-white py-3 rounded-xl font-bold text-xs uppercase tracking-wider hover:border-pop-cyan transition-colors flex items-center justify-center gap-2">
-                  <span>Chiama: +39 349 472 1506</span>
+              <div class="flex flex-wrap items-center gap-x-6 gap-y-2 pt-1 text-sm">
+                <a href="https://maps.google.com/?q=Double+B.+Burgers+Via+Noalese+99+Zero+Branco" target="_blank" rel="noopener noreferrer"
+                  class="text-accent font-semibold underline underline-offset-4 decoration-accent/50 hover:text-paper transition-colors">
+                  Apri su Google Maps
                 </a>
-              </div>
-            </div>
-
-            <!-- Social pill -->
-            <div class="pt-4 border-t border-pub-border/70 flex items-center justify-between text-xs text-zinc-400">
-              <span>Seguici sui social:</span>
-              <div class="flex items-center gap-3">
+                <a href="tel:+393494721506"
+                  class="text-paper font-semibold underline underline-offset-4 decoration-hairline hover:decoration-accent transition-colors tnum">
+                  349 472 1506
+                </a>
                 <a href="https://www.instagram.com/doubleb.burgers/" target="_blank" rel="noopener noreferrer"
-                  class="hover:text-pop-pink font-bold">
+                  class="text-muted hover:text-paper transition-colors">
                   Instagram
                 </a>
-                <span>•</span>
                 <a href="https://it-it.facebook.com/doublebburgers/" target="_blank" rel="noopener noreferrer"
-                  class="hover:text-pop-cyan font-bold">
+                  class="text-muted hover:text-paper transition-colors">
                   Facebook
                 </a>
               </div>
             </div>
+          </div>
 
+          <!-- Colonna destra: Prenotazione Tavolo -->
+          <div id="prenota" class="lg:col-span-6 bg-surface border border-hairline p-6 sm:p-10 scroll-mt-24">
+            <h3 class="font-display text-2xl sm:text-3xl tracking-tight text-paper uppercase">
+              PRENOTA UN TAVOLO
+            </h3>
+            <p class="mt-2 text-sm text-muted">
+              Compila i dati per inviare la richiesta su WhatsApp o chiamaci direttamente. Per gruppi numerosi nei weekend consigliamo di prenotare in anticipo.
+            </p>
+
+            <form onsubmit="submitReservation(event)" class="mt-7 space-y-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="resName" class="block text-xs font-semibold uppercase tracking-wider text-muted mb-2">Nome e Cognome</label>
+                  <input id="resName" type="text" required placeholder="Mario Rossi"
+                    class="w-full bg-ink border border-field focus:border-accent px-4 py-3 text-sm text-paper placeholder:text-muted/60 focus:outline-none rounded-none" />
+                </div>
+
+                <div>
+                  <label for="resGuests" class="block text-xs font-semibold uppercase tracking-wider text-muted mb-2">Persone</label>
+                  <select id="resGuests"
+                    class="w-full bg-ink border border-field focus:border-accent px-4 py-3 text-sm text-paper focus:outline-none rounded-none tnum">
+                    <option value="2 persone">2 persone</option>
+                    <option value="3 persone">3 persone</option>
+                    <option value="4 persone" selected>4 persone</option>
+                    <option value="5 persone">5 persone</option>
+                    <option value="6 persone">6 persone</option>
+                    <option value="7 persone">7 persone</option>
+                    <option value="8 persone">8 persone</option>
+                    <option value="Più di 8 persone">Più di 8 persone</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="resDate" class="block text-xs font-semibold uppercase tracking-wider text-muted mb-2">Data</label>
+                  <input id="resDate" type="date" required
+                    class="w-full bg-ink border border-field focus:border-accent px-4 py-3 text-sm text-paper focus:outline-none rounded-none tnum" />
+                </div>
+
+                <div>
+                  <label for="resTime" class="block text-xs font-semibold uppercase tracking-wider text-muted mb-2">Fascia oraria</label>
+                  <select id="resTime"
+                    class="w-full bg-ink border border-field focus:border-accent px-4 py-3 text-sm text-paper focus:outline-none rounded-none tnum">
+                    <optgroup label="Cena (Cucina attiva fino alle 22:00)">
+                      <option value="18:30">18:30</option>
+                      <option value="19:00">19:00</option>
+                      <option value="19:30">19:30</option>
+                      <option value="20:00" selected>20:00</option>
+                      <option value="20:30">20:30</option>
+                      <option value="21:15">21:15</option>
+                      <option value="22:00">22:00 (Ultimo ordine cucina)</option>
+                      <option value="22:30">22:30 (Solo Birre &amp; Banco)</option>
+                    </optgroup>
+                    <optgroup label="Pranzo Lun–Ven (12:00 – 14:00)">
+                      <option value="12:00">12:00</option>
+                      <option value="12:30">12:30</option>
+                      <option value="13:00">13:00</option>
+                      <option value="13:30">13:30</option>
+                    </optgroup>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="resNotes" class="block text-xs font-semibold uppercase tracking-wider text-muted mb-2">Note (opzionale)</label>
+                <input id="resNotes" type="text" placeholder="Allergie, pane celiaci, seggiolone"
+                  class="w-full bg-ink border border-field focus:border-accent px-4 py-3 text-sm text-paper placeholder:text-muted/60 focus:outline-none rounded-none" />
+              </div>
+
+              <p class="text-xs text-muted border-l-2 border-accent pl-3 py-0.5">
+                La cucina chiude alle <strong class="text-paper tnum">22:00</strong>. Per cenare consigliamo arrivo entro le <strong class="text-paper tnum">21:15</strong>.
+              </p>
+
+              <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                <button type="submit"
+                  class="magnetic-btn flex-1 px-6 py-3.5 bg-accent text-ink font-bold text-sm tracking-tight hover:bg-paper rounded-none">
+                  Prenota su WhatsApp
+                </button>
+                <a href="tel:+393494721506"
+                  class="px-6 py-3.5 border border-field text-paper font-semibold text-sm text-center hover:border-paper transition-colors rounded-none tnum">
+                  Chiama 349 472 1506
+                </a>
+              </div>
+            </form>
           </div>
 
         </div>
-
       </div>
     </section>
 
   </main>
 
-  <!-- FOOTER -->
-  <footer class="bg-[#090b0e] border-t border-pub-border py-12 text-zinc-400 text-xs scroll-reveal">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
-
-      <div class="flex items-center gap-3">
-        <img src="assets/logo.png" alt="Double B Burgers Logo"
-          class="w-10 h-10 object-contain rounded-xl bg-black border border-pop-yellow shadow-pop-sm" />
-        <div>
-          <span class="font-bold text-white tracking-wider block">DOUBLE B. BURGERS & D.B.BREW</span>
-          <span class="text-zinc-500 text-[11px]">Via Noalese 99, 31059 Zero Branco (TV) • Tel. +39 349 472 1506</span>
-        </div>
+  <!-- FOOTER MINIMALE -->
+  <footer class="bg-taproom py-10">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-sm text-muted">
+      <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+        <span class="font-display text-paper tracking-tight">DOUBLE B.</span>
+        <span>© <span id="footerYear"></span> Double B. Burgers &amp; D.B.Brew · Brewing for Miracle since 2018 · Zero Branco (TV)</span>
       </div>
-
-      <div class="flex flex-wrap items-center justify-center gap-6 text-zinc-500 font-medium">
-        <a href="#taplist" class="hover:text-zinc-300">Spine</a>
-        <a href="#menu" class="hover:text-zinc-300">Menu</a>
-        <a href="#filosofia" class="hover:text-zinc-300">Birrificio</a>
-        <a href="#locale" class="hover:text-zinc-300">Il Pub</a>
-        <a href="#info" class="hover:text-zinc-300">Orari & Mappa</a>
+      <div class="flex items-center gap-6">
+        <a href="#cucina" class="hover:text-paper transition-colors">Cucina</a>
+        <a href="#dbbrew" class="hover:text-accent transition-colors">D.B.Brew</a>
+        <a href="https://www.instagram.com/doubleb.burgers/" target="_blank" rel="noopener noreferrer" class="hover:text-paper transition-colors">Instagram</a>
+        <a href="https://it-it.facebook.com/doublebburgers/" target="_blank" rel="noopener noreferrer" class="hover:text-paper transition-colors">Facebook</a>
       </div>
-
-      <p class="text-zinc-600 text-[11px] text-center md:text-right">
-        Double B. Burgers & D.B.Brew • Zero Branco (TV)
-      </p>
-
     </div>
   </footer>
 
-  <!-- BOOKING MODAL -->
-  <div id="bookingModal"
-    class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
-    <div
-      class="bg-pub-card border-2 border-black rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl relative space-y-5 animate-in fade-in zoom-in-95 duration-200">
+  <!-- CASSETTO ASPORTO (SLIDE-OVER DRAWER) -->
+  <div id="cartDrawer" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle">
+    <div onclick="closeCart()" class="drawer-backdrop fixed inset-0 bg-black/75"></div>
+    <div class="fixed inset-y-0 right-0 flex max-w-full pl-8">
+      <div class="drawer-panel w-screen max-w-md bg-surface border-l border-hairline flex flex-col justify-between">
 
-      <!-- Close modal button -->
-      <button onclick="closeBookingModal()"
-        class="absolute top-4 right-4 w-8 h-8 rounded-full bg-zinc-800 text-zinc-300 hover:text-white flex items-center justify-center">
-        ✕
-      </button>
-
-      <div class="space-y-1">
-        <div
-          class="sticker-badge bg-pop-yellow text-black font-extrabold text-[10px] uppercase px-2.5 py-0.5 rounded inline-block">
-          Double B Zero Branco (TV)
-        </div>
-        <h3 class="font-display text-3xl text-white uppercase tracking-wider">
-          PRENOTA IL TUO TAVOLO
-        </h3>
-        <p class="text-zinc-400 text-xs">
-          Compila per avviare la richiesta via WhatsApp o chiamaci direttamente.
-        </p>
-      </div>
-
-      <!-- Quick contact form -->
-      <form onsubmit="handleReservationSubmit(event)" class="space-y-4">
-        <div>
-          <label class="block text-xs font-bold text-zinc-300 uppercase mb-1">Nome e Cognome</label>
-          <input type="text" id="resName" required placeholder="Mario Rossi"
-            class="w-full bg-[#1b1f2b] border border-pub-border rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-pop-yellow" />
-        </div>
-
-        <div class="grid grid-cols-2 gap-3">
-          <div>
-            <label class="block text-xs font-bold text-zinc-300 uppercase mb-1">Data</label>
-            <input type="date" id="resDate" required
-              class="w-full bg-[#1b1f2b] border border-pub-border rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-pop-yellow" />
-          </div>
-          <div>
-            <label class="block text-xs font-bold text-zinc-300 uppercase mb-1">Persone</label>
-            <select id="resGuests"
-              class="w-full bg-[#1b1f2b] border border-pub-border rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-pop-yellow">
-              <option value="2">2 persone</option>
-              <option value="3">3 persone</option>
-              <option value="4">4 persone</option>
-              <option value="5">5 persone</option>
-              <option value="6+">6 o più persone</option>
-            </select>
-          </div>
-        </div>
-
-        <div>
-          <label class="block text-xs font-bold text-zinc-300 uppercase mb-1">Orario Desiderato</label>
-          <select id="resTime"
-            class="w-full bg-[#1b1f2b] border border-pub-border rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-pop-yellow">
-            <option value="12:30">12:30 (Pranzo di Lavoro Lun-Ven)</option>
-            <option value="13:00">13:00 (Pranzo di Lavoro Lun-Ven)</option>
-            <option value="19:00">19:00 (Cucina attiva)</option>
-            <option value="19:30">19:30 (Cucina attiva)</option>
-            <option value="20:00">20:00 (Cucina attiva)</option>
-            <option value="20:30">20:30 (Cucina attiva)</option>
-            <option value="21:15">21:15 (Cucina attiva)</option>
-            <option value="22:00">22:00 (Ultimo ordine cucina)</option>
-            <option value="22:30">22:30 (Solo Birre & Banco)</option>
-          </select>
-        </div>
-
-        <!-- Kitchen notice -->
-        <p class="text-[11px] text-amber-400 font-semibold bg-amber-400/10 p-2 rounded-lg border border-amber-400/20">
-          La cucina chiude alle 22:00. Per cenare consigliamo arrivo entro le 21:15.
-        </p>
-
-        <div class="pt-2 flex flex-col gap-2.5">
-          <button type="submit"
-            class="w-full sticker-badge bg-pop-lime text-black py-3 rounded-xl font-black text-sm uppercase tracking-wider hover:bg-lime-400 transition-colors flex items-center justify-center gap-2">
-            Invia Richiesta su WhatsApp
+        <div class="px-6 py-5 border-b border-hairline flex items-center justify-between">
+          <h2 id="cartDrawerTitle" class="font-display text-xl text-paper uppercase">ORDINE ASPORTO</h2>
+          <button type="button" onclick="closeCart()" class="text-sm font-semibold text-muted hover:text-paper px-2 py-1">
+            Chiudi
           </button>
-          <a href="tel:+393494721506"
-            class="w-full text-center py-2 text-xs font-bold text-zinc-400 hover:text-white uppercase">
-            Oppure chiama: +39 349 472 1506
-          </a>
         </div>
-      </form>
 
+        <div id="cartList" class="flex-1 overflow-y-auto px-6 py-4 divide-y divide-hairline">
+          <!-- Popolato via js/app.js -->
+        </div>
+
+        <div class="px-6 py-5 border-t border-hairline bg-ink space-y-4">
+          <div class="grid grid-cols-2 gap-4">
+            <div>
+              <label for="pickupTime" class="block text-xs font-medium text-muted mb-1.5">Orario di ritiro</label>
+              <select id="pickupTime" class="w-full bg-surface border border-field focus:border-accent px-3 py-2 text-sm text-paper focus:outline-none rounded-none tnum">
+                <option value="19:00">19:00</option>
+                <option value="19:30">19:30</option>
+                <option value="20:00" selected>20:00</option>
+                <option value="20:30">20:30</option>
+                <option value="21:00">21:00</option>
+                <option value="21:30">21:30</option>
+                <option value="12:30 (Pranzo)">12:30 (Pranzo)</option>
+                <option value="13:00 (Pranzo)">13:00 (Pranzo)</option>
+              </select>
+            </div>
+            <div>
+              <label for="pickupName" class="block text-xs font-medium text-muted mb-1.5">Nome</label>
+              <input id="pickupName" type="text" placeholder="Il tuo nome"
+                class="w-full bg-surface border border-field focus:border-accent px-3 py-2 text-sm text-paper placeholder:text-muted/60 focus:outline-none rounded-none" />
+            </div>
+          </div>
+
+          <div>
+            <label for="pickupNotes" class="block text-xs font-medium text-muted mb-1.5">Note (cottura, allergie)</label>
+            <input id="pickupNotes" type="text" placeholder="Es. cottura media, pane celiaci"
+              class="w-full bg-surface border border-field focus:border-accent px-3 py-2 text-sm text-paper placeholder:text-muted/60 focus:outline-none rounded-none" />
+          </div>
+
+          <div class="flex items-baseline justify-between pt-2 border-t border-hairline">
+            <span class="text-sm text-muted">Totale stimato</span>
+            <span id="cartTotal" class="text-lg font-bold text-paper tnum">€ 0,00</span>
+          </div>
+
+          <button id="checkoutBtn" type="button" onclick="sendTakeawayOrder()"
+            class="w-full py-3.5 bg-accent text-ink font-bold text-sm tracking-tight hover:bg-paper transition-colors disabled:opacity-40 disabled:cursor-not-allowed rounded-none">
+            Invia ordine su WhatsApp
+          </button>
+        </div>
+
+      </div>
     </div>
   </div>
 
-  <!-- ALLERGEN & DISH DETAIL MODAL -->
-  <div id="allergenModal"
-    class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
-    <div
-      class="bg-pub-card border-2 border-black rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative space-y-5 animate-in fade-in zoom-in-95 duration-200">
-
-      <button onclick="closeAllergenModal()"
-        class="absolute top-4 right-4 w-8 h-8 rounded-full bg-zinc-800 text-zinc-300 hover:text-white flex items-center justify-center">
-        ✕
-      </button>
-
-      <div class="space-y-1">
-        <span
-          class="sticker-badge bg-pop-yellow text-black font-extrabold text-[10px] uppercase px-2 py-0.5 rounded inline-block">
-          Scheda Tecnica & Allergeni
-        </span>
-        <h3 id="modalDishTitle" class="font-display text-3xl text-white uppercase tracking-wider">
-          TITOLO PIATTO
-        </h3>
-        <p id="modalDishPrice" class="font-display text-2xl text-pop-yellow">
-          €0.00
-        </p>
-      </div>
-
-      <div class="bg-[#181c27] p-4 rounded-xl border border-pub-border space-y-1">
-        <h4 class="text-xs font-bold text-zinc-400 uppercase tracking-wider">Descrizione & Ingredienti</h4>
-        <p id="modalDishDesc" class="text-zinc-300 text-sm leading-relaxed"></p>
-      </div>
-
-      <div class="space-y-2">
-        <h4 class="text-xs font-bold text-pop-yellow uppercase tracking-wider">Tabella Allergeni (Reg. UE 1169/2011)
-        </h4>
-        <div id="modalAllergenList" class="space-y-1.5 text-xs text-zinc-300 max-h-40 overflow-y-auto pr-1"></div>
-      </div>
-
-      <div class="pt-3 border-t border-pub-border/80 flex items-center justify-between gap-3">
-        <button onclick="closeAllergenModal()"
-          class="px-4 py-2.5 rounded-xl border border-white/20 text-xs font-bold text-zinc-300 hover:text-white uppercase">
+  <!-- MODALE SCHEDA PIATTO & ALLERGENI (REG. UE 1169/2011) -->
+  <div id="allergenModal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modalDishTitle">
+    <div onclick="closeAllergenModal()" class="fixed inset-0 bg-black/80 backdrop-blur-xs"></div>
+    <div class="relative z-10 w-full max-w-lg bg-surface border border-hairline p-6 sm:p-8 space-y-6">
+      <div class="flex items-start justify-between gap-4 border-b border-hairline pb-4">
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-widest text-accent mb-1">SCHEDA TECNICA &amp; ALLERGENI</p>
+          <h3 id="modalDishTitle" class="font-display text-2xl sm:text-3xl text-paper uppercase tracking-tight">PIATTO</h3>
+          <p id="modalDishPrice" class="mt-1 text-lg font-bold text-accent tnum">€ 0,00</p>
+        </div>
+        <button type="button" onclick="closeAllergenModal()" aria-label="Chiudi scheda allergeni"
+          class="px-3 py-1.5 border border-field text-sm font-semibold text-muted hover:text-paper hover:border-paper transition-colors rounded-none">
           Chiudi
         </button>
-        <button onclick="closeAllergenModal(); openBookingModal();"
-          class="sticker-badge bg-pop-yellow text-black px-5 py-2.5 rounded-xl font-black text-xs uppercase tracking-wider">
-          Prenota un Tavolo
-        </button>
       </div>
 
+      <div>
+        <p class="text-xs font-bold uppercase tracking-wider text-muted mb-1.5">Ingredienti</p>
+        <p id="modalDishDesc" class="text-sm text-paper/90 leading-relaxed"></p>
+      </div>
+
+      <div>
+        <p class="text-xs font-bold uppercase tracking-wider text-muted mb-2">Allergeni presenti (Reg. UE 1169/2011)</p>
+        <div id="modalAllergenList" class="max-h-48 overflow-y-auto pr-1"></div>
+      </div>
     </div>
   </div>
 
-  <!-- Toast Notification Box -->
-  <div id="toastBox"
-    class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
-    <div
-      class="bg-pop-yellow text-black border-2 border-black font-bold text-xs uppercase px-4 py-3 rounded-xl shadow-pop flex items-center gap-2">
-      <span id="toastMessage">Operazione completata con successo!</span>
-    </div>
+  <!-- TOAST DISCRETO -->
+  <div id="toast" class="toast-bar fixed bottom-5 left-1/2 z-50 bg-paper text-ink px-5 py-2.5 text-sm font-bold pointer-events-none">
+    Aggiunto all'ordine
   </div>
 
-  <!-- JS Modules (defer = execute in order after DOM parsing) -->
-  <script src="js/config.js" defer></script>
-  <script src="js/utils.js" defer></script>
-  <script src="js/navigation.js" defer></script>
-  <script src="js/modals.js" defer></script>
-  <script src="js/app.js" defer></script>
+  <!-- JS Modules -->
+  <script src="js/config.js?v=4"></script>
+  <script src="js/app.js?v=4"></script>
 </body>
-
 </html>

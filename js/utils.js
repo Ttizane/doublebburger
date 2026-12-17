@@ -72,3 +72,28 @@ function initScrollReveal() {
 
   revealItems.forEach(el => observer.observe(el));
 }
+
+/**
+ * Bind 3D mouse tilt interaction on .pop-card-3d elements.
+ */
+function bind3DTiltCards() {
+  const cards = document.querySelectorAll('.pop-card-3d');
+  cards.forEach(card => {
+    if (card._tiltBound) return;
+    card._tiltBound = true;
+    card.addEventListener('mousemove', e => {
+      const rect = card.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      const centerX = rect.width / 2;
+      const centerY = rect.height / 2;
+      const rotateX = ((y - centerY) / centerY) * -4;
+      const rotateY = ((x - centerX) / centerX) * 4;
+      card.style.transform = `perspective(900px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) translateY(-3px)`;
+    });
+    card.addEventListener('mouseleave', () => {
+      card.style.transform = 'perspective(900px) rotateX(0deg) rotateY(0deg) translateY(0px)';
+    });
+  });
+}
+
